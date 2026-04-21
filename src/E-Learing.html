@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENTB ADVISORY SYSTEM</title>
+    <link rel="stylesheet" href="./output.css">
+    <link rel="stylesheet" href="./style.css">
+  <!--  icons -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body class="w-full h-screen flex justify-center items-center bg-[#FBFBFB] ">
+  <!-- section one -->
+    <section id="box" class="w-[20%] max-sm:w-[70%] p-1 max-sm:h-full gap-1.5 h-screen  max-sm:absolute max-sm:ml-[-30%] transition max-sm:hidden flex justify-center items-center flex-col stay">
+<div class="w-[99%] h-[18%] bg-[#00B751] rounded-3xl flex justify-center items-center">
+<img src="./tools/paau.jpg" class="w-[40%]" alt="">
+</div>
+<div class="w-[99%] h-[82%] bg-[#00B751] rounded-3xl flex items-center justify-center flex-col gap-2">
+
+   <!-- 1 -->
+    <div class="w-[97%] h-[10%] flex items-center text-white">
+        
+<h1 class="flex gap-3.75 ml-1.5 font-bold"> <i class="fa fa-columns"></i>  <a href="./Dashboard.html">Dashboard</a></h1>
+    </div>
+    <!-- 2 -->
+ <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-list"></i>  <a href="./Course List.html">Course List</a></h1>
+    </div>
+    <div class="w-[97%] h-[10%] flex items-center text-white">
+<h1 class="current flex gap-3.75 ml-1.5"><i class="fa fa-book"></i> <a href="./E-Learing.html">E-Learning</a></h1>
+    </div>
+    <!-- 3 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-line-chart"></i>  <a href="./Calculate.html">CGPA Information</a></h1>
+    </div>
+    <!-- 4 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-server"></i>  <a href="./Registration.html">Course Registration</a></h1>
+    </div>
+    <!-- 5 -->
+    <!-- 6 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-key"></i>  <a href="./Registered.html">Course Registered</a></h1>
+    </div>
+    <!-- 7 -->
+   <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-tag"></i>  <a href="./Rules and Regulation.html">Departmental R&R</a></h1>
+    </div>
+    <!-- 9 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-user-o"></i>  <a href="./Student Fees AD.html">Shool Fees Advising</a></h1>
+    </div>
+    <!-- 10 -->
+       <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-key"></i>  <a href="./Career path.html">Career Path</a></h1>
+    </div>
+     
+</div>
+ </section>
+    <!-- section two -->
+
+    <section class="w-[80%] h-full bg-[#FBFBFB] max-sm:w-full scroll">
+<header class="w-full h-[10%] p-1 flex justify-center items-center">
+<div class="w-[98%] h-full flex justify-center items-center">
+    <div class="w-[40%] h-full flex items-center max-sm:block " >
+
+        
+<div id="mySidenav" class="sidenav max-sm:block flex flex-col justify-center items-center ">
+
+
+  <div class="w-[99%] h-[18%] bg-[#00B751] rounded-3xl flex justify-center items-center ">
+<img src="./tools/paau.jpg" class="w-[20%]" alt="">
+  <a href="javascript:void(0)" class="closebtn justify-end" onclick="closeNav()">&times;</a>
+</div>
+<div class="w-[99%] h-[82%] bg-[#00B751] mt-1 rounded-3xl flex items-center justify-center flex-col gap-2">
+   <!-- 1 -->
+    <div class="w-[97%] h-[10%] flex items-center text-white">
+        
+<h1 class="flex gap-3.75 ml-1.5 font-bold"> <i class="fa fa-columns"></i>  <a href="./Dashboard.html">Dashboard</a></h1>
+    </div>
+       <div class="w-[97%] h-[10%] flex items-center text-white">
+<h1 class="current flex gap-3.75 ml-1.5"><i class="fa fa-book"></i> <a href="./E-Learing.html">E-Learning</a></h1>
+    </div>
+    <!-- 2 -->
+ <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-list"></i>  <a href="./Course List.html">Course List</a></h1>
+    </div>
+    <!-- 3 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-line-chart"></i>  <a href="./Calculate.html">CGPA Information</a></h1>
+    </div>
+    <!-- 4 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-server"></i>  <a href="./Registration.html">Course Registration</a></h1>
+    </div>
+    <!-- 5 -->
+ <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-tag"></i>  <a href="./Rules and Regulation.html">Departmental R&R</a></h1>
+    </div>
+    <!-- 7 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-user-o"></i>  <a href="./Student Fees AD.html">Shool Fees Advising</a></h1>
+    </div>
+    <!-- 8 -->
+       <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-key"></i>  <a href="./Career path.html">Career Path</a></h1>
+    </div>
+</div>
+
+
+</div>
+<span class="max-sm:block hidden text-3xl cursor-pointer" id="sp" onclick="openNav()">&#9776;</span>
+
+    </div>
+  <div class="w-[30%] h-full flex items-center justify-center">
+<div class="w-[90%] text-white h-[90%] rounded-2xl flex-col flex font-bold p-1">
+
+</div>
+    </div>
+    <div class="w-[30%] h-full flex items-center justify-center">
+<div class="w-[90%] flex justify-center items-center text-white h-[90%] bg-[#00B751] rounded-2xl flex-col font-bold text-[1.7vh] p-1">
+<h1 class="ml-1.5">Session
+<p class="font-extralight">
+    2025/2026
+</p>
+</h1>
+</div>
+    </div>
+</div>
+</header>
+
+
+<section class="w-full flex flex-col justify-center items-center">
+   <div class="w-[98%] ">
+<h1 class="font-bold text-2xl">
+   E-Learning Dashboard
+</h1>
+    </div>
+
+    <div class="w-[98%] text-white bg-[#00B751] rounded-2xl flex justify-center items-center">
+<!-- words -->
+<h5 class="ml-5 mb-2.5 mt-1.5">
+ Advising statements for e-learning courses are most effective 
+ when they are proactive, conversional, and focused on building
+  student autonomy while reducing feeling of isolation. Student
+   are to treat online courses like in-person classes, managingg time actively, and fostering a fortering a growth mindset.
+</h5>
+
+    </div>
+</section>
+<section class="h-full w-full mt-2">
+   
+    <!-- 1 -->
+<div class="w-full flex justify-center items-center max-sm:flex-col p-1.5 gap-2">
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>  <h1>CSC101-INTRODUCTION TO COMPUTER</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="https://www.google.com/search?sca_esv=81d9cd906da268ff&sxsrf=ANbL-n7qWps6YdzTnpYwqEDu9QiMPvDw3g:1775885553233&udm=7&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3sbM0Xv-BZKE_VrZb6-djVhOtEikQxVPaqfTMUjZRiWtc4eIxdwaGq8rf74gkoZQnd2tSuU9uovWegz6AtklYMUbyObAA7_K6T1DpYAm4aIic4UN-qyXjJexbtS7gxC9OcP4tJTp_ZQAVGroYQADne3Hmbx59-ph-vRQZcwDGKzgIgfCvQ&q=introduction+to+computer&sa=X&sqi=2&ved=2ahUKEwjxq7-cieWTAxWl-LsIHU6SMuYQtKgLegQIFBAB&biw=502&bih=640&dpr=1">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>  <h1>CSC102-INTRODUCTION TO PROBLEM SOLVING</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="https://www.google.com/search?q=NTRODUCTION+TO+PROBLEM+SOLVING+tutorial&oq=NTRODUCTION+TO+PROBLEM+SOLVING+tutorial&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIJCAEQIRgKGKABMgkIAhAhGAoYoAEyCQgDECEYChigAdIBCDgxNjZqMGo3qAIIsAIB8QVZiMoX9MMYsg&sourceid=chrome&ie=UTF-8">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+</div>
+<!-- 2 -->
+ <div class="w-full flex justify-center items-center max-sm:flex-col p-1.5 gap-2">
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1></h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1>CSC201-COMPUTER APPLICATION</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="https://www.google.com/search?q=COMPUTER+APPLICATION+tutorial&sca_esv=81d9cd906da268ff&udm=7&biw=502&bih=640&sxsrf=ANbL-n5bZKfCRKGxIsPpvkzuIg6bfyzesw%3A1775885558415&ei=9tzZaZCKGa2ahbIPqcjtyQo&ved=0ahUKEwiQ3fueieWTAxUtTUEAHSlkO6kQ4dUDCBE&uact=5&oq=COMPUTER+APPLICATION+tutorial&gs_lp=EhZnd3Mtd2l6LW1vZGVsZXNzLXZpZGVvIh1DT01QVVRFUiBBUFBMSUNBVElPTiB0dXRvcmlhbDIHECMY6gIYJzIHECMY6gIYJzIHECMY6gIYJzIHECMY6gIYJzIHECMY6gIYJzIHECMY6gIYJzIHECMY6gIYJzIHECMY6gIYJzIHECMY6gIYJzIHECMY6gIYJ0jkUVAAWJ1JcAF4AZABAJgBAKABAKoBALgBA8gBAPgBAfgBApgCAaACVKgCCpgDVJIHATGgBwCyBwC4BwDCBwM1LTHIB1KACAE&sclient=gws-wiz-modeless-video">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+</div>
+<!-- 3 -->
+ <div class="w-full flex justify-center items-center max-sm:flex-col p-1.5 gap-2">
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1>CSC203 OBJECT-ORIENTED PROGRAMMING</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="https://www.google.com/search?q=OBJECT-ORIENTED+PROGRAMMING+tutorial&sca_esv=81d9cd906da268ff&udm=7&biw=1366&bih=641&sxsrf=ANbL-n47SbdUFsYrvMIJQiP9LxwfgK2JRQ%3A1775885617681&ei=Md3ZaamkKYm3hbIPzpW2uQ0&ved=0ahUKEwjpgJ27ieWTAxWJW0EAHc6KLdcQ4dUDCBE&uact=5&oq=OBJECT-ORIENTED+PROGRAMMING+tutorial&gs_lp=EhZnd3Mtd2l6LW1vZGVsZXNzLXZpZGVvIiRPQkpFQ1QtT1JJRU5URUQgUFJPR1JBTU1JTkcgdHV0b3JpYWwyBhAAGAcYHjIGEAAYBxgeMgYQABgHGB4yBhAAGAcYHjIGEAAYBxgeMgYQABgHGB4yBhAAGAcYHjIGEAAYBxgeMgYQABgHGB4yBBAAGB5I-2BQ5kBYmlZwAngBkAEAmAHjAqABogaqAQUyLTIuMbgBA8gBAPgBAvgBAZgCBaAC2wbCAgoQABhHGNYEGLADmAMAiAYBkAYIkgcHMi4wLjIuMaAH-BeyBwUyLTIuMbgHzgbCBwUyLTIuM8gHLYAIAQ&sclient=gws-wiz-modeless-video">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1>CSC206-COMPUTER PROGRAMMING I</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+</div>
+<!-- 4 -->
+<div class="w-full flex justify-center items-center max-sm:flex-col p-1.5 gap-2">
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1>CSC207-OPERATING SYSTEM<h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1>CSC209-DATABASE DESIGN AND MANAGEMENT i</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+</div>
+<!-- 5 -->
+<div class="w-full flex justify-center items-center max-sm:flex-col p-1.5 gap-2">
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1>STA111 PROBABILITY I</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1>CSC211 COMPUTER ARCHITECTURE AND ORGANIZATION I</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+</div>
+<!-- 6 -->
+<div class="w-full flex justify-center items-center max-sm:flex-col p-1.5 gap-2">
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1>CSC213-COMPILER CONSTRUCTION I</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1>CSC202-DISCRETE STRUCTURES</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="https://www.google.com/search?q=DISCRETE+STRUCTURES+tutorial&sca_esv=81d9cd906da268ff&udm=7&biw=502&bih=640&sxsrf=ANbL-n4qZaaMU9VoGP5_Yigoo3YplVRuzw%3A1775885672523&ei=aN3ZabzWH6-2hbIPq4nJqQY&ved=0ahUKEwi8qrDVieWTAxUvW0EAHatEMmUQ4dUDCBE&uact=5&oq=DISCRETE+STRUCTURES+tutorial&gs_lp=EhZnd3Mtd2l6LW1vZGVsZXNzLXZpZGVvIhxESVNDUkVURSBTVFJVQ1RVUkVTIHR1dG9yaWFsSABQAFgAcAB4AZABAJgBAKABAKoBALgBA8gBAPgBAvgBAZgCAKACAJgDAJIHAKAHALIHALgHAMIHAMgHAIAIAQ&sclient=gws-wiz-modeless-video">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+</div>
+<!-- 7 -->
+ <div class="w-full flex justify-center items-center max-sm:flex-col p-1.5 gap-2">
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1>CSC301-STRUCTURED PROGRAMMING</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="https://www.google.com/search?q=STRUCTURED+PROGRAMMING+tutorial&sca_esv=81d9cd906da268ff&udm=7&biw=502&bih=640&sxsrf=ANbL-n7gSF50AJH-aEX5jmC9L8KR_FDzCA%3A1775885769809&ei=yd3ZaZSPMee0hbIP-rbCwQk&ved=0ahUKEwjUl-KDiuWTAxVnWkEAHXqbMJgQ4dUDCBE&uact=5&oq=STRUCTURED+PROGRAMMING+tutorial&gs_lp=EhZnd3Mtd2l6LW1vZGVsZXNzLXZpZGVvIh9TVFJVQ1RVUkVEIFBST0dSQU1NSU5HIHR1dG9yaWFsSK4mUABYrxNwAHgAkAEAmAEAoAEAqgEAuAEDyAEA-AEB-AECmAIAoAIAmAMAkgcAoAcAsgcAuAcAwgcAyAcAgAgB&sclient=gws-wiz-modeless-video">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1>CSC303-COMPUTER ARCHITECTURE AND ORGANISATION </h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="https://www.google.com/search?q=COMPUTER+ARTECTURE+AND+ORGANISATION+tutorial&sca_esv=81d9cd906da268ff&udm=7&biw=502&bih=640&sxsrf=ANbL-n60Wa_i0JBJnNOoqXof6gXYXTLgVw%3A1775885818999&ei=-t3ZafTbPIithbIPg7SFsAg&ved=0ahUKEwj0wJybiuWTAxWIVkEAHQNaAYYQ4dUDCBE&uact=5&oq=COMPUTER+ARTECTURE+AND+ORGANISATION+tutorial&gs_lp=EhZnd3Mtd2l6LW1vZGVsZXNzLXZpZGVvIixDT01QVVRFUiBBUlRFQ1RVUkUgQU5EIE9SR0FOSVNBVElPTiB0dXRvcmlhbEiPLVAAWLUgcAB4AJABAJgBAKABAKoBALgBA8gBAPgBAfgBApgCAKACAJgDAJIHAKAHALIHALgHAMIHAMgHAIAIAQ&sclient=gws-wiz-modeless-video">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+</div>
+<!-- 8 -->
+ <div class="w-full flex justify-center items-center max-sm:flex-col p-1.5 gap-2">
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1>CSC305-COMPUTATIONAL SCIENCE AND NUMERICAL METHODS</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="https://www.google.com/search?q=COMPUTATION+SCIENCE+AND+NUMERICAL+METHODES+tutorial&sca_esv=81d9cd906da268ff&udm=7&biw=502&bih=640&sxsrf=ANbL-n4SpqzuFwHzNzeQL2dLPo9Yqhinpw%3A1775885859043&ei=I97ZabGtAruEhbIP9vXRyAY&ved=0ahUKEwjxyqiuiuWTAxU7QkEAHfZ6FGkQ4dUDCBE&uact=5&oq=COMPUTATION+SCIENCE+AND+NUMERICAL+METHODES+tutorial&gs_lp=EhZnd3Mtd2l6LW1vZGVsZXNzLXZpZGVvIjNDT01QVVRBVElPTiBTQ0lFTkNFIEFORCBOVU1FUklDQUwgTUVUSE9ERVMgdHV0b3JpYWxI2BhQAFj2E3AAeAGQAQCYAQCgAQCqAQC4AQPIAQD4AQH4AQKYAgCgAgCYAwDiAwUSATEgQJIHAKAHALIHALgHAMIHAMgHAIAIAQ&sclient=gws-wiz-modeless-video">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1> CSC307-OPERATING SYSTEM II</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="https://www.google.com/search?q=OPERATING+STYSTEM+II+tutorial&sca_esv=81d9cd906da268ff&udm=7&biw=502&bih=640&sxsrf=ANbL-n6owJ-voMarKFn4iXzMwy889WUg2g%3A1775885925518&ei=Zd7Zaa6wH_KJhbIPk-mH2Ac&ved=0ahUKEwju9oHOiuWTAxXyREEAHZP0AXsQ4dUDCBE&uact=5&oq=OPERATING+STYSTEM+II+tutorial&gs_lp=EhZnd3Mtd2l6LW1vZGVsZXNzLXZpZGVvIh1PUEVSQVRJTkcgU1RZU1RFTSBJSSB0dXRvcmlhbEgAUABYAHAAeACQAQCYAQCgAQCqAQC4AQPIAQD4AQL4AQGYAgCgAgCYAwDiAwUSATEgQJIHAKAHALIHALgHAMIHAMgHAIAIAQ&sclient=gws-wiz-modeless-video">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+</div>
+
+<!-- 9 -->
+ <div class="w-full flex justify-center items-center max-sm:flex-col p-1.5 gap-2">
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1>CSC309 SYSTEM ANALYSIS AND DESIGN</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="https://www.google.com/search?q=SYSTEM+ANALYSIS+AND+DESIGN+tutorial&sca_esv=81d9cd906da268ff&udm=7&biw=502&bih=640&sxsrf=ANbL-n63oOD3bv583BnBodDzJg9J3TxGVw%3A1775886015556&ei=v97ZadjRIfe0hbIPk6K9iAY&ved=0ahUKEwiYrfn4iuWTAxV3WkEAHRNRD2EQ4dUDCBE&uact=5&oq=SYSTEM+ANALYSIS+AND+DESIGN+tutorial&gs_lp=EhZnd3Mtd2l6LW1vZGVsZXNzLXZpZGVvIiNTWVNURU0gQU5BTFlTSVMgQU5EIERFU0lHTiB0dXRvcmlhbEgAUABYAHAAeAGQAQCYAQCgAQCqAQC4AQPIAQD4AQL4AQGYAgCgAgCYAwDiAwUSATEgQJIHAKAHALIHALgHAMIHAMgHAIAIAQ&sclient=gws-wiz-modeless-video">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1>CSC311-SURVEY OF PROGRAMMING LANGUAGE</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="https://www.google.com/search?q=SURVEY+OF+PROGRAMMING+LANGUAGE+tutorial&sca_esv=81d9cd906da268ff&udm=7&biw=502&bih=640&sxsrf=ANbL-n7RWhX8okn0kgIcet4UL7N09Z4FWw%3A1775886078717&ei=_t7Zae2-K_q3hbIP2dXNkQY&ved=0ahUKEwjttYiXi-WTAxX6W0EAHdlqM2IQ4dUDCBE&uact=5&oq=SURVEY+OF+PROGRAMMING+LANGUAGE+tutorial&gs_lp=EhZnd3Mtd2l6LW1vZGVsZXNzLXZpZGVvIidTVVJWRVkgT0YgUFJPR1JBTU1JTkcgTEFOR1VBR0UgdHV0b3JpYWxIuxlQAFjcC3AAeACQAQCYAQCgAQCqAQC4AQPIAQD4AQH4AQKYAgCgAgCYAwCSBwCgBwCyBwC4BwDCBwDIBwCACAE&sclient=gws-wiz-modeless-video">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+</div>
+
+<!-- 9 -->
+
+<div class="w-full flex justify-center items-center max-sm:flex-col p-1.5 gap-2">
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1>CSC399-SIWES</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="https://www.google.com/search?q=+SIWES+tutorial&sca_esv=81d9cd906da268ff&udm=7&biw=502&bih=640&sxsrf=ANbL-n4DFAGIax7Nf5dZNtTZ3IFpsdzd0A%3A1775886202149&ei=et_ZacDtCJLqhbIPyIOM2QI&ved=0ahUKEwjAkvbRi-WTAxUSdUEAHcgBIysQ4dUDCBE&uact=5&oq=+SIWES+tutorial&gs_lp=EhZnd3Mtd2l6LW1vZGVsZXNzLXZpZGVvIg8gU0lXRVMgdHV0b3JpYWxIvBVQAFj2BHAAeACQAQCYAQCgAQCqAQC4AQPIAQD4AQGYAgCgAgCYAwCSBwCgBwCyBwC4BwDCBwDIBwCACAE&sclient=gws-wiz-modeless-video">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1>GST102 PHILOSOPHY AND LOGIC</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+</div>
+<!-- 10 -->
+ <div class="w-full flex justify-center items-center max-sm:flex-col p-1.5 gap-2">
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1>BIO101 GENERAL BIOLOGY I</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+
+<div class="w-[50%] max-sm:w-[98%] bg-gray-200 rounded-2xl">
+<div class="w-full h-17.5 text-center flex justify-center items-center">
+  <i class="fa fa-book"></i>   <h1>CHM121 BASIC INORGANC CHEMISTRY</h1>
+</div>
+<div class="w-full h-[30%] bg-[#00B751] flex justify-center items-center rounded-b-2xl">
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-youtube"></i> <h1><a href="">Youtube Tutorial</a></h1>
+</div>
+<div class="h-full w-[50%] text-center">
+   <i class="fa fa-university"></i> PDF
+</div>
+</div>
+</div>
+</div>
+
+
+</section>
+
+    </section>
+
+
+<script src="./function.js"></script>
+</body>
+</html>

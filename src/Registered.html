@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Registered Courses</title>
+    <link rel="stylesheet" href="./output.css">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./bb.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="w-full">
+<header class="bg-[#00B751] p-1 flex justify-center items-center">
+  <div class="w-[50%] flex items-center text-white font-bold">
+  <div>
+    <div>
+      <h1>Welcome to PAAU Portal</h1>
+      <p>Course Registration System</p>
+    </div>
+  </div>
+  </div>
+
+  <div class="text-white flex justify-center items-center w-[50%]">
+<div class=" border border-[#FBFBFB] rounded-2xl h-7.5 w-[80%] flex justify-center items-center font-bold">
+ <a href="registration.html" class="max-sm:text-[13px] text-2xl">← Back to Registration</a>
+</div>
+   
+  </div>
+</header>
+
+<!-- Hero Banner -->
+<div class=" w-full mt-2s justify-center text-white items-center hidden " id="heroBanner">
+  <div class="content w-[96%] bg-[#00B751] rounded-4xl">
+    <div class="mt-2 ml-3.5">Registration Confirmed</div>
+    <h2 class="ml-3.5">Your Registered <span>Courses</span></h2>
+    <p id="heroSub" class="ml-3.5" style="color:var(--muted);font-size:0.92rem;margin-top:8px;">Loading your course registration details…</p>
+    <div class="meta-row ml-3.5 mb-3.5 flex w-full gap-4 mt-2" id="metaRow"></div>
+  </div>
+</div>
+
+<div class="w-full flex justify-center items-center">
+<div class="w-[97%] bg-gray-200"  id="mainContent">
+
+  <!-- Summary Stats -->
+  <div class="flex justify-center items-center mt-3 hidden" id="summaryCard">
+   <div class="w-[96%] bg-[#00B751] text-white rounded-3xl flex justify-center items-center">
+    <div class="w-[80%] flex mt-3 mb-3 p-1.5 max-sm:gap-3.5 gap-16 justify-center items-center">
+      <div class="stat text-center">
+        <div class="stat-val text-amber-500 font-bold text-4xl" id="statCourses">0</div>
+        <div class="stat-label">Courses Registered</div>
+      </div>
+      <div class="stat text-center">
+        <div class="stat-val text-amber-500 font-bold text-4xl" id="statUnits">0</div>
+        <div class="stat-label">Total Units</div>
+      </div>
+      <div class="stat text-center">
+        <div class="stat-val text-amber-500 font-bold text-4xl" id="statLevel">—</div>
+        <div class="stat-label">Current Level</div>
+      </div>
+      </div> 
+   <div class="w-[20%]">  
+    <button class="print-btn bg-amber-500 w-[90%] max-sm:text-[14px] h-14 rounded-3xl mt-1.5 mb-1.5" onclick="window.print()">🖨 Print Slip</button></div>
+  </div>
+   </div>
+
+  <!-- Section Title -->
+  <div class="section-title ml-3.5 mt-1.5 mb-2.5 font-bold" id="gridTitle">Enrolled Courses</div>
+
+  <!-- Courses Grid -->
+  <div class="courses-grid mt-1.5 mb-2.5 font-bold w-full flex justify-center items-center max-sm:flex-col gap-2 p-2" id="coursesGrid"></div>
+
+  <!-- Empty State --> 
+  <div class="empty-state mt-1.5 mb-2.5 font-bold hidden" id="emptyState">
+    <div class="icon">📭</div>
+    <h3>No Registered Courses Found</h3>
+    <p>You haven't completed a course registration yet. Go back and select your courses.</p>
+    <a href="registration.html" class="go-back">Go to Registration</a>
+  </div>
+
+</div>
+</div>
+
+<script>
+// Course image color schemes — used to generate beautiful canvas art for each course
+const courseThemes = {
+  GST: { hue: 200, name: 'Philosophy' },
+  ENG: { hue: 160, name: 'Engineering' },
+  MTH: { hue: 260, name: 'Mathematics' },
+  PHY: { hue: 30,  name: 'Physics' },
+  ENS: { hue: 120, name: 'Environment' },
+  DEFAULT: { hue: 210, name: 'Course' }
+};
+
+const courseIcons = {
+  GST211: '🧠', GST212: '☮️',
+  ENG201: '📐', ENG202: '✏️', ENG203: '🏗️', ENG204: '🔥',
+  ENG205: '💻', ENG206: '🔧', ENG207: '⚡',
+  ENG301: '📊', ENG302: '💧', ENG303: '🏛️', ENG304: '♨️',
+  ENG305: '🎛️', ENG306: '📏', ENG307: '🏭', ENG308: '🔢',
+  ENG309: '🏗️', ENG310: '⚙️', ENS301: '🌿',
+  ENG401: '🌊', ENG402: '🌡️', ENG403: '📋', ENG404: '📐',
+  ENG405: '📅', ENG406: '🏗️', ENG407: '📳', ENG408: '⚡',
+  ENG409: '🦺', ENG410: '🔩', ENG411: '🔬', ENG412: '⚖️',
+  MTH201: '∫', MTH202: '📈', MTH301: '∂'
+};
+
+function drawCourseCanvas(canvas, course) {
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width = 440;
+  const H = canvas.height = 320;
+
+  const prefix = course.code.replace(/[0-9]/g, '');
+  const theme = courseThemes[prefix] || courseThemes.DEFAULT;
+  const h = theme.hue;
+
+  // Background gradient
+
+  const grd = ctx.createLinearGradient(0, 0, W, H);
+  grd.addColorStop(0, `hsl(${h}, 55%, 12%)`);
+  grd.addColorStop(1, `hsl(${h + 40}, 50%, 18%)`);
+  ctx.fillStyle = grd;
+  ctx.fillRect(0, 0, W, H);
+
+  // Decorative circles
+  for (let i = 0; i < 4; i++) {
+    const cx = W * [0.8, 0.2, 1.0, 0.5][i];
+    const cy = H * [0.2, 0.8, 0.9, 0.1][i];
+    const r  = [90, 70, 60, 55][i];
+    const grad2 = ctx.createRadialGradient(cx, cy, 0, cx, cy, r);
+    grad2.addColorStop(0, `hsla(${h + 30}, 60%, 50%, 0.18)`);
+    grad2.addColorStop(1, `hsla(${h}, 50%, 30%, 0)`);
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, 0, Math.PI * 2);
+    ctx.fillStyle = grad2;
+    ctx.fill();
+  }
+
+  // Grid lines
+  ctx.strokeStyle = `hsla(${h}, 50%, 70%, 0.06)`;
+  ctx.lineWidth = 1;
+  for (let x = 0; x < W; x += 30) {
+    ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke();
+  }
+  for (let y = 0; y < H; y += 30) {
+    ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke();
+  }
+
+  // Icon
+  const icon = courseIcons[course.code] || '📚';
+  ctx.font = '56px serif';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText(icon, W / 2, H / 2 - 16);
+
+  // Course code pill
+  const pillW = 120, pillH = 28, pillX = W/2 - pillW/2, pillY = H/2 + 36;
+  ctx.beginPath();
+  ctx.roundRect(pillX, pillY, pillW, pillH, 14);
+  ctx.fillStyle = `hsla(${h + 20}, 60%, 55%, 0.25)`;
+  ctx.fill();
+  ctx.strokeStyle = `hsla(${h + 20}, 60%, 65%, 0.35)`;
+  ctx.lineWidth = 1;
+  ctx.stroke();
+  ctx.font = 'bold 11px "DM Sans", sans-serif';
+  ctx.fillStyle = `hsl(${h + 20}, 60%, 80%)`;
+  ctx.fillText(course.code, W / 2, pillY + 14);
+}
+
+function renderRegisteredCourses() {
+  const raw = localStorage.getItem('registeredCourses');
+
+  if (!raw) {
+    document.getElementById('emptyState').style.display = 'block';
+    document.getElementById('heroBanner').style.display = 'none';
+    return;
+  }
+
+  const data = JSON.parse(raw);
+  const { level, courses, totalUnits, date } = data;
+
+  // Hero
+  document.getElementById('heroSub').textContent =
+    `${level} Level · Registered on ${date}`;
+  document.getElementById('metaRow').innerHTML = `
+    <div class="meta-item"><div class="meta-dot"></div><strong>${courses.length} courses</strong> enrolled</div>
+    <div class="meta-item"><div class="meta-dot" style="background:var(--gold)"></div><strong>${totalUnits} units</strong> total</div>
+    <div class="meta-item"><div class="meta-dot" style="background:var(--accent)"></div><strong>${level} Level</strong> programmes</div>
+  `;
+
+  // Summary stats
+  document.getElementById('statCourses').textContent = courses.length;
+  document.getElementById('statUnits').textContent = totalUnits;
+  document.getElementById('statLevel').textContent = level;
+  document.getElementById('summaryCard').style.display = 'flex';
+  document.getElementById('gridTitle').style.display = 'flex';
+
+  // Render cards
+  const grid = document.getElementById('coursesGrid');
+  courses.forEach((course, i) => {
+    const card = document.createElement('div');
+    card.className = 'reg-card';
+    card.style.animationDelay = (i * 0.07) + 's';
+
+    // Determine level from course code number
+    const num = parseInt(course.code.replace(/[^0-9]/g, ''));
+    const courseLevel = Math.floor(num / 100) * 100;
+    const isCarryover = courseLevel < level;
+
+    card.innerHTML = `
+      <div class="img-wrapper">
+        <canvas id="canvas-${i}"></canvas>
+        <div class="img-level-badge">${isCarryover ? '↩ Carryover · ' : ''}${courseLevel} Level</div>
+      </div>
+      <div class="card-body">
+        <div class="reg-code">${course.code}</div>
+        <div class="reg-name">${course.name}</div>
+        <div class="reg-footer">
+          <div class="reg-units">${course.units} unit${course.units > 1 ? 's' : ''}</div>
+          <div class="reg-check">✓</div>
+        </div>
+      </div>
+    `;
+
+    grid.appendChild(card);
+
+    // Draw canvas after DOM insert
+    requestAnimationFrame(() => {
+      const canvas = document.getElementById(`canvas-${i}`);
+      if (canvas) drawCourseCanvas(canvas, course);
+    });
+  });
+}
+
+// Run on load
+window.addEventListener('load', renderRegisteredCourses);
+</script>
+</body>
+</html>
+
+
+ 

@@ -1,0 +1,162 @@
+
+  :root {
+    --deep: #FBFBFB;
+    --navy: #0f1c3a;
+    --card: #00B751;
+    --accent:#FBFBFB ;
+    --gold: #00B751;
+    --teal: #0eb8a0;
+    --red: #e84040;
+    --muted: #6b7a9a;
+    --border: rgba(255,255,255,0.07);
+    --radius: 12px;
+  }
+
+
+
+  /* ── COURSE GRID ── */
+  .course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+    margin-bottom: 36px;
+    display: none;
+  }
+
+  .course-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+    position: relative;
+    overflow: hidden;
+    animation: slideUp 0.35s ease both;
+  }
+  .course-card::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 3px;
+    background: var(--accent);
+    transform: scaleY(0);
+    transition: transform 0.2s;
+    transform-origin: bottom;
+  }
+  .course-card:hover { border-color: rgba(232,160,32,0.3); transform: translateY(-3px); box-shadow: 0 12px 30px rgba(0,0,0,0.4); }
+  .course-card:hover::before { transform: scaleY(1); }
+  .course-card.selected {
+    background: rgba(14,184,160,0.1);
+    border-color: var(--teal);
+  }
+  .course-card.selected::before { background: var(--teal); transform: scaleY(1); }
+  .course-card.disabled { opacity: 0.35; cursor: not-allowed; }
+
+  .course-code {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 6px;
+  }
+  .course-card.selected .course-code { color: var(--teal); }
+  .course-name {
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--text);
+    margin-bottom: 12px;
+    line-height: 1.4;
+  }
+  .course-footer {
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .course-units {
+    background: rgba(255,255,255,0.06);
+    border-radius: 50px;
+    padding: 4px 12px;
+    font-size: 0.78rem;
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .course-card.selected .course-units { background: rgba(14,184,160,0.15); color: var(--teal); }
+  .tick {
+    width: 22px; height: 22px;
+    border: 1.5px solid var(--border);
+    border-radius: 50%;
+    display: grid; place-items: center;
+    transition: all 0.2s;
+    font-size: 11px;
+    color: transparent;
+  }
+  .course-card.selected .tick {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #fff;
+  }
+
+  /* ── CARRYOVER SECTION ── */
+  .carryover-section { display: none; }
+  .co-section-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--red);
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(232,64,64,0.2);
+  }
+
+  /* ── REGISTER BUTTON ── */
+  .register-wrap {
+    text-align: center;
+    margin-top: 30px;
+    display: none;
+  }
+  #registerBtn {
+    background: linear-gradient(135deg, var(--accent), var(--gold));
+    color: #0a0f1e;
+    border: none;
+    padding: 16px 60px;
+    border-radius: 50px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    letter-spacing: 0.04em;
+  }
+  #registerBtn:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(232,160,32,0.35); }
+  #registerBtn:disabled { opacity: 0.4; cursor: not-allowed; transform: none; box-shadow: none; }
+
+  /* ── TOAST ── */
+  #toast {
+    position: fixed;
+    bottom: 30px; right: 30px;
+    padding: 14px 24px;
+    border-radius: var(--radius);
+    font-size: 0.9rem;
+    font-weight: 500;
+    z-index: 999;
+    transform: translateY(80px);
+    opacity: 0;
+    transition: all 0.35s cubic-bezier(.23,1,.32,1);
+    max-width: 340px;
+    line-height: 1.4;
+  }
+  #toast.show { transform: translateY(0); opacity: 1; }
+  #toast.error { background: var(--red); color: #fff; }
+  #toast.success { background: var(--teal); color: #fff; }
+  #toast.warn { background: var(--accent); color: #0a0f1e; }
+
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes slideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 640px) {
+    header { padding: 14px 20px; }
+    .hero { padding: 30px 20px 20px; }
+    .main { padding: 0 20px 60px; }
+    .unit-meter { display: none; }
+  }

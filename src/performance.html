@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENTB ADVISORY SYSTEM</title>
+    <link rel="stylesheet" href="./output.css">
+    <link rel="stylesheet" href="./style.css">
+  <!--  icons -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body class="regbody bg-fixed flex justify-center items-center">
+    <div class="w-[97%] mt-4 h-full">
+<div class="w-full conn rounded-3xl border border-white">
+
+  <h1 class="mt-2 text-white ml-1.5">Student Progress Tracker</h1>
+     <div class="w-[98%] flex justify-center items-center gap-1 p-2.5 mt-2.5">
+<div class="w-[20%] h-10 text-[1.9vh] conn text-white rounded-2xl border flex justify-center items-center border-fuchsia-200">
+<a href="#dashboard">Dashboard</a> 
+</div>
+
+<div class="w-[20%] h-10 text-[1.9vh] conn text-white rounded-2xl border flex justify-center items-center border-fuchsia-200">
+    <a href="#add-student">Add Student</a>
+</div>
+
+<div class="w-[20%] h-10 text-[1.9vh] conn text-white rounded-2xl border flex justify-center items-center border-fuchsia-200">
+ <a href="#add-grade">Add Grade</a>
+</div>
+
+<div class="w-[20%] h-10 text-[1.9vh] conn text-white rounded-2xl border flex justify-center items-center border-fuchsia-200">
+<a href="#report">Report</a>
+</div>
+
+<div class="w-[20%] h-10 text-[1.9vh] conn text-white rounded-2xl border flex justify-center items-center border-fuchsia-200">
+<h1>
+    Welcome
+</h1>
+</div>
+    </div>
+
+
+  <!-- Dashboard Section -->
+  <section id="dashboard" class="conn border border-white border-t-0 mt-1.5 text-white">
+    <h2 class="font-bold ml-2.5 text-[3vh]">Dashboard</h2>
+    <p class="ml-2.5 mt-1.5">Total Students: <strong id="total-students">0</strong></p>
+    <p class="ml-2.5 mt-1.5">Class Average: <strong id="class-average">N/A</strong></p>
+
+    <h3 class="ml-2.5 mt-1.5">Student List</h3>
+    <table class="mt-1.5 w-full" border="1" cellpadding="5" cellspacing="0">
+      <thead class="conn border border-white w-full">
+        <tr>
+          <th>#</th>
+          <th>Name</th>
+          <th>ID</th>
+          <th>Subjects</th>
+          <th>Average Grade</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="student-table-body" class="text-white">
+        <tr>
+          <td colspan="7">No students added yet.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <hr>
+
+  <!-- Add Student Section -->
+  <section id="add-student">
+    <h2 class="ml-2.5 text-white font-bold mt">Add New Student</h2>
+    <label class="text-center text-white ml-3 font-bold" for="student-name">Full Name:</label><br>
+    <input class="text-white ml-3 h-8.5 rounded-3xl conn border border-gray-200 text-center mt-3.5" type="text" id="student-name" placeholder="e.g. John Doe" size="30"><br><br>
+
+    <label class="text-center text-white ml-3 font-bold" for="student-id">Student ID:</label><br>
+    <input class="text-white ml-3 h-8.5 rounded-3xl conn border border-gray-200 text-center mt-3.5" type="text" id="student-id" placeholder="e.g. STU001" size="30"><br><br>
+
+    <label class="text-center text-white ml-3 font-bold" for="student-class">Class / Grade Level:</label><br>
+    <input class="text-white ml-3 h-8.5 rounded-3xl conn border border-gray-200 text-center mt-3.5" type="text" id="student-class" placeholder="e.g. Grade 10A" size="30"><br><br>
+
+    <button class="ml-3 border border-gray-200 rounded-3xl w-27 conn text-white font-bold cursor-pointer" onclick="addStudent()">Add Student</button>
+    <p id="add-student-msg"></p>
+  </section>
+
+  <hr class="border border-white mt-2.5" >
+
+  <!-- Add Grade Section -->
+  <section id="add-grade">
+    <h2 class="ml-2.5 mt-2 text-white font-bold">Add / Update Grade</h2>
+
+    <label class="text-center text-white ml-3 font-bold" for="grade-student-select">Select Student:</label><br>
+    <select class="ml-3" id="grade-student-select" size="1">
+      <option value="">-- Select a Student --</option>
+    </select><br><br>
+
+    <label class="text-center text-white ml-3 font-bold" for="grade-subject">Subject:</label><br>
+    <input class="text-white ml-3 h-8.5 rounded-3xl conn border border-gray-200 text-center mt-3.5" type="text" id="grade-subject" placeholder="e.g. Mathematics" size="30"><br><br>
+
+    <label class="text-center text-white ml-3 font-bold" for="grade-score">Score (0–100):</label><br>
+    <input class="text-white ml-3 h-8.5 rounded-3xl conn border border-gray-200 text-center mt-3.5" type="number" id="grade-score" min="0" max="100" size="10"><br><br>
+
+    <label class="text-center text-white ml-3 font-bold" for="grade-term">Semester:</label><br>
+    <select id="grade-term">
+      <option value="Term 1">Semester 1</option>
+      <option value="Term 2">Semester 2</option>
+    </select><br><br>
+
+    <button onclick="addGrade()">Save Grade</button>
+    <p id="add-grade-msg"></p>
+  </section>
+
+  <hr class="border border-white">
+
+  <!-- Report Section -->
+  <section id="report">
+    <h2 class="ml-2.5 text-white font-bold mt-2.5">Student Report</h2>
+
+    <label class="text-center text-white ml-3 font-bold" for="report-student-select">Select Student:</label><br>
+    <select class="ml-3 mt-2.5" id="report-student-select">
+      <option value="">-- Select a Student --</option>
+    </select><br><br>
+
+    <button class="text-white ml-3" onclick="generateReport()">Generate Report</button>
+
+    <div id="report-output"></div>
+  </section>
+
+  <hr class="border border-white">
+  <footer>
+    <small class="ml-2.5">Student Progress Tracker &mdash; All data is stored in your browser session only.</small>
+  </footer>
+
+  <script>
+    // ---- Data Store ----
+    let students = []; // { id, name, classLevel, grades: [{subject, score, term}] }
+
+    // ---- Helpers ----
+    function getStudentById(id) {
+      return students.find(s => s.id === id);
+    }
+
+    function calcAverage(grades) {
+      if (!grades || grades.length === 0) return null;
+      const sum = grades.reduce((acc, g) => acc + g.score, 0);
+      return (sum / grades.length).toFixed(1);
+    }
+
+    function getLetterGrade(avg) {
+      if (avg === null) return 'N/A';
+      if (avg >= 90) return 'A';
+      if (avg >= 80) return 'B';
+      if (avg >= 70) return 'C';
+      if (avg >= 60) return 'D';
+      return 'F';
+    }
+
+    function getStatus(avg) {
+      if (avg === null) return 'No Grades';
+      if (avg >= 50) return 'Passing';
+      return 'Failing';
+    }
+
+    function refreshStudentDropdowns() {
+      const selects = ['grade-student-select', 'report-student-select'];
+      selects.forEach(selId => {
+        const sel = document.getElementById(selId);
+        const currentVal = sel.value;
+        sel.innerHTML = '<option value="">-- Select a Student --</option>';
+        students.forEach(s => {
+          const opt = document.createElement('option');
+          opt.value = s.id;
+          opt.textContent = `${s.name} (${s.id})`;
+          sel.appendChild(opt);
+        });
+        sel.value = currentVal;
+      });
+    }
+
+    function refreshDashboard() {
+      document.getElementById('total-students').textContent = students.length;
+
+      const allGrades = students.flatMap(s => s.grades);
+      if (allGrades.length === 0) {
+        document.getElementById('class-average').textContent = 'N/A';
+      } else {
+        const total = allGrades.reduce((a, g) => a + g.score, 0);
+        document.getElementById('class-average').textContent =
+          (total / allGrades.length).toFixed(1) + '%';
+      }
+
+      const tbody = document.getElementById('student-table-body');
+      if (students.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7">No students added yet.</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = '';
+      students.forEach((s, i) => {
+        const avg = calcAverage(s.grades);
+        const letter = getLetterGrade(avg ? parseFloat(avg) : null);
+        const status = getStatus(avg ? parseFloat(avg) : null);
+        const subjectList = [...new Set(s.grades.map(g => g.subject))].join(', ') || 'None';
+
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td>${i + 1}</td>
+          <td>${s.name}</td>
+          <td>${s.id}</td>
+          <td>${subjectList}</td>
+          <td>${avg !== null ? avg + '% (' + letter + ')' : 'N/A'}</td>
+          <td>${status}</td>
+          <td>
+            <button onclick="deleteStudent('${s.id}')">Delete</button>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    // ---- Add Student ----
+    function addStudent() {
+      const name = document.getElementById('student-name').value.trim();
+      const id = document.getElementById('student-id').value.trim();
+      const classLevel = document.getElementById('student-class').value.trim();
+      const msg = document.getElementById('add-student-msg');
+
+      if (!name || !id || !classLevel) {
+        msg.textContent = 'Error: All fields are required.';
+        return;
+      }
+      if (students.find(s => s.id === id)) {
+        msg.textContent = 'Error: A student with this ID already exists.';
+        return;
+      }
+
+      students.push({ id, name, classLevel, grades: [] });
+      document.getElementById('student-name').value = '';
+      document.getElementById('student-id').value = '';
+      document.getElementById('student-class').value = '';
+
+      msg.textContent = `Student "${name}" added successfully.`;
+      refreshStudentDropdowns();
+      refreshDashboard();
+    }
+
+    // ---- Delete Student ----
+    function deleteStudent(id) {
+      if (!confirm('Are you sure you want to delete this student and all their grades?')) return;
+      students = students.filter(s => s.id !== id);
+      refreshStudentDropdowns();
+      refreshDashboard();
+      document.getElementById('report-output').innerHTML = '';
+    }
+
+    // ---- Add Grade ----
+    function addGrade() {
+      const studentId = document.getElementById('grade-student-select').value;
+      const subject = document.getElementById('grade-subject').value.trim();
+      const scoreRaw = document.getElementById('grade-score').value;
+      const term = document.getElementById('grade-term').value;
+      const msg = document.getElementById('add-grade-msg');
+
+      if (!studentId) { msg.textContent = 'Error: Please select a student.'; return; }
+      if (!subject) { msg.textContent = 'Error: Please enter a subject.'; return; }
+      if (scoreRaw === '' || isNaN(scoreRaw)) { msg.textContent = 'Error: Please enter a valid score.'; return; }
+
+      const score = parseFloat(scoreRaw);
+      if (score < 0 || score > 100) { msg.textContent = 'Error: Score must be between 0 and 100.'; return; }
+
+      const student = getStudentById(studentId);
+      // Replace if subject+term combo already exists
+      const existing = student.grades.findIndex(g => g.subject === subject && g.term === term);
+      if (existing >= 0) {
+        student.grades[existing].score = score;
+        msg.textContent = `Updated ${subject} (${term}) for ${student.name}.`;
+      } else {
+        student.grades.push({ subject, score, term });
+        msg.textContent = `Grade added for ${student.name}: ${subject} — ${score}% (${term}).`;
+      }
+
+      document.getElementById('grade-subject').value = '';
+      document.getElementById('grade-score').value = '';
+      refreshDashboard();
+    }
+
+    // ---- Generate Report ----
+    function generateReport() {
+      const studentId = document.getElementById('report-student-select').value;
+      const output = document.getElementById('report-output');
+
+      if (!studentId) {
+        output.innerHTML = '<p>Please select a student.</p>';
+        return;
+      }
+
+      const s = getStudentById(studentId);
+      const avg = calcAverage(s.grades);
+      const letter = getLetterGrade(avg ? parseFloat(avg) : null);
+      const status = getStatus(avg ? parseFloat(avg) : null);
+
+      // Group grades by term
+      const byTerm = {};
+      s.grades.forEach(g => {
+        if (!byTerm[g.term]) byTerm[g.term] = [];
+        byTerm[g.term].push(g);
+      });
+
+      let termTables = '';
+      if (Object.keys(byTerm).length === 0) {
+        termTables = '<p>No grades recorded yet.</p>';
+      } else {
+        for (const term in byTerm) {
+          const termGrades = byTerm[term];
+          const termAvg = calcAverage(termGrades);
+          termTables += `
+            <h4>${term}</h4>
+            <table border="1" cellpadding="4" cellspacing="0">
+              <thead>
+                <tr><th>Subject</th><th>Score</th><th>Letter Grade</th></tr>
+              </thead>
+              <tbody>
+                ${termGrades.map(g => `
+                  <tr>
+                    <td>${g.subject}</td>
+                    <td>${g.score}%</td>
+                    <td>${getLetterGrade(g.score)}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+              <tfoot>
+                <tr><td><strong>Term Average</strong></td><td colspan="2"><strong>${termAvg}%</strong></td></tr>
+              </tfoot>
+            </table>
+            <br>
+          `;
+        }
+      }
+
+      output.innerHTML = `
+        <hr>
+        <h3>Report for: ${s.name}</h3>
+        <p><strong>Student ID:</strong> ${s.id}</p>
+        <p><strong>Class / Level:</strong> ${s.classLevel}</p>
+        <p><strong>Overall Average:</strong> ${avg !== null ? avg + '% (' + letter + ')' : 'N/A'}</p>
+        <p><strong>Overall Status:</strong> ${status}</p>
+        <h4>Grade Breakdown by Term</h4>
+        ${termTables}
+      `;
+    }
+
+    // ---- Init ----
+    refreshDashboard();
+  </script>
+
+</div>  
+ </div> 
+      
+</body>
+</html>

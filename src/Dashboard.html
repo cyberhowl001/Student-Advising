@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENTB ADVISORY SYSTEM</title>
+    <link rel="stylesheet" href="./output.css">
+    <link rel="stylesheet" href="./style.css">
+  <!--  icons -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body class="w-full h-screen flex justify-center items-center bg-[#FBFBFB] ">
+  <!-- section one -->
+    <section id="box" class="w-[20%] max-sm:w-[70%] p-1 max-sm:h-full gap-1.5 h-screen  max-sm:absolute max-sm:ml-[-30%] transition max-sm:hidden flex justify-center items-center flex-col stay">
+<div class="w-[99%] h-[18%] bg-[#00B751] rounded-3xl flex justify-center items-center">
+<img src="./tools/paau.jpg" class="w-[40%]" alt="">
+</div>
+<div class="w-[99%] h-[82%] bg-[#00B751] rounded-3xl flex items-center justify-center flex-col gap-2">
+
+   <!-- 1 -->
+    <div class="w-[97%] h-[10%] flex items-center text-white">
+        
+<h1 class="current flex gap-3.75 ml-1.5 font-bold"> <i class="fa fa-columns"></i>  <a href="./Dashboard.html">Dashboard</a></h1>
+    </div>
+    <!-- 2 -->
+ <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-list"></i>  <a href="./Course List.html">Course List</a></h1>
+    </div>
+    <div class="w-[97%] h-[10%] flex items-center text-white">
+<h1 class="flex gap-3.75 ml-1.5"><i class="fa fa-book"></i> <a href="./E-Learing.html">E-Learning</a></h1>
+    </div>
+    <!-- 3 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-line-chart"></i>  <a href="./Calculate.html">CGPA Information</a></h1>
+    </div>
+    <!-- 4 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-server"></i>  <a href="./Registration.html">Course Registration</a></h1>
+    </div>
+    <!-- 5 -->
+
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-key"></i>  <a href="./Registered.html">Course Registered</a></h1>
+    </div>
+    <!--6  -->
+   <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-tag"></i>  <a href="./Rules and Regulation.html">Departmental R&R</a></h1>
+    </div>
+    <!-- 7 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-user-o"></i>  <a href="./Student Fees AD.html">Shool Fees Advising</a></h1>
+    </div>
+    <!-- 8 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-key"></i>  <a href="./Career path.html">Career Path</a></h1>
+    </div>     
+</div>
+</section>
+
+    <!-- section two -->
+
+    <section class="w-[80%] h-full bg-[#FBFBFB] max-sm:w-full scroll">
+<header class="w-full h-[10%] p-1 flex justify-center items-center">
+<div class="w-[98%] h-full flex justify-center items-center">
+    <div class="w-[40%] h-full flex items-center max-sm:block " >
+
+        
+<div id="mySidenav" class="sidenav max-sm:block flex flex-col justify-center items-center ">
+
+
+  <div class="w-[99%] h-[18%] bg-[#00B751] rounded-3xl flex justify-center items-center ">
+<img src="./tools/paau.jpg" class="w-[20%]" alt="">
+  <a href="javascript:void(0)" class="closebtn justify-end" onclick="closeNav()">&times;</a>
+</div>
+<div class="w-[99%] h-[82%] bg-[#00B751] mt-1 rounded-3xl flex items-center justify-center flex-col gap-2">
+   <!-- 1 -->
+    <div class="w-[97%] h-[10%] flex items-center text-white">
+        
+<h1 class="current flex gap-3.75 ml-1.5 font-bold"> <i class="fa fa-columns"></i>  <a href="./Dashboard.html">Dashboard</a></h1>
+    </div>
+       <div class="w-[97%] h-[10%] flex items-center text-white">
+<h1 class="flex gap-3.75 ml-1.5"><i class="fa fa-book"></i> <a href="./E-Learing.html">E-Learning</a></h1>
+    </div>
+    <!-- 2 -->
+ <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-list"></i>  <a href="./Course List.html">Course List</a></h1>
+    </div>
+    <!-- 3 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-line-chart"></i>  <a href="./Calculate.html">CGPA Information</a></h1>
+    </div>
+    <!-- 4 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-server"></i>  <a href="./Registration.html">Course Registration</a></h1>
+    </div>
+    <!-- 5 -->
+ <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-tag"></i>  <a href="./Rules and Regulation.html">Departmental R&R</a></h1>
+    </div>
+    <!-- 7 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-user-o"></i>  <a href="./Student Fees AD.html">Shool Fees Advising</a></h1>
+    </div>
+    <!-- 8 -->
+       <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-key"></i>  <a href="./Career path.html">Career Path</a></h1>
+    </div>
+</div>
+
+
+</div>
+<span class="max-sm:block hidden text-3xl cursor-pointer" id="sp" onclick="openNav()">&#9776;</span>
+    </div>
+
+     <div class="w-[30%] h-full flex items-center justify-center">
+
+<div class="w-[90%] text-[1.6vh] text-white h-[90%] bg-[#00B751] rounded-2xl flex-col flex justify-center items-center font-bold p-1">
+<h1 class="ml-1.5">Session
+<p class="font-extralight">
+    2025/2026
+</p>
+</h1>
+</div>
+    </div>
+
+     <div class="w-[30%] h-full flex items-center justify-center">
+<div class="w-[90%] text-white h-[90%] bg-[#00B751] justify-center items-center rounded-2xl flex-col flex font-bold p-1 text-[1.2vh]">
+    <h1>Current Phase</h1>
+    <div id="status">Loading...</div>
+      <h1 id="nextLabel">Countdown</h1>
+  </div>
+</div>
+    </div>
+</div>
+</header>
+
+
+<section class="w-full flex flex-col justify-center items-center">
+   <div class="w-[98%] ">
+<h1 class="font-bold text-2xl">
+    Dashboard
+</h1>
+    </div>
+
+    <div class="w-[98%] text-white h-[25vh] bg-[#00B751]  rounded-2xl flex justify-center items-center">
+ <div class="w-[65%] bg-[#FBFBFB] cursor-pointer  h-full rounded-l-2xl flex justify-center items-center">
+<div class="bg-[#00B751] w-37.5 h-37.5 rounded-full  flex justify-center items-center">
+<div class="flex justify-center cursor-pointer w-32.5 h-32.5 rounded-full items-center bg-blue-600">
+<div class="flex justify-center cursor-pointer text-center w-25 text-black  h-25  rounded-full items-center bg-gray-300">
+<h1 class="text-[1.5vh]">
+<a href="./tracking.html">  Preformance <br> Tracking</a>
+</h1>
+</div>
+</div>
+</div>
+ </div>
+
+ <div class="w-[35%] font-bold text-[1.8vh] p-1 h-full rounded-r-2xl">
+  <div class="card">
+<div class="countdown">
+      <div class="time-box w-[99%] mt-1.5 border border-gray-200 rounded-2xl">
+        <span class="mt-1.5 mb-1.5" id="days">0</span>
+        <label>Days</label>
+      </div>
+      <div class="time-box w-[99%] mt-1.5 border border-gray-200 rounded-2xl">
+        <span class="mt-1.5 mb-1.5" id="hours">0</span>
+        <label>Hours</label>
+      </div>
+      <div class="time-box w-[99%] mt-1.5 border border-gray-200 rounded-2xl">
+        <span class="mt-1.5 mb-1.5" id="minutes">0</span>
+        <label>Minutes</label>
+      </div>
+      <div class="time-box w-[99%] mt-1.5 border border-gray-200 rounded-2xl">
+        <span class="mt-1.5 mb-1.5" id="seconds">0</span>
+        <label>Seconds</label>
+      </div>
+    </div>
+    
+    <button class="w-[99%] mt-3.5 cursor-pointer border border-gray-200 rounded-2xl" onclick="resetTimer()">Reset Start Date</button>
+  </div>
+ </div>
+    </div>
+</section>
+
+<div class="w-full mt-1 font-bold">
+<h1 class="ml-2">Academic Performance</h1>
+  <h1 class="ml-2">Student Performance Chart</h1>
+  <p class="subtitle ml-2">GP scores across semesters — select a level, then click chart points to adjust</p>
+</div>
+<section class="w-full h-[40vh] max-sm:h-[40vh] mt-2 flex justify-center gap-1.5 items-center max-sm:flex-col">
+<div class="w-[65%] max-sm:w-[98%] max-sm:h-full h-full p-1 flex justify-center items-center flex-col">
+    <div class="w-full h-[90%]">
+<div class="w-full h-full justify-center flex items-center gap-1.5">
+
+<div class="w-[35%] bg-white h-[97%] rounded-2xl justify-center items-center flex-col flex cont border border-blue-600 p-1.5">
+
+      <!-- Level Radio Buttons "-->
+  <div class="level-selector mt-9 max-sm:mt-10" id="levelSelector"></div>
+</div>
+
+<div class="w-[70%] h-[97%]  bg-gray-200 border-2 border-blue-600 rounded-2xl cont flex justify-center items-center p-1.5">
+  <!-- GP Summary Cards -->
+  <div class="gp-grid mt-5.5 max-sm:mt-37.5" id="gpCards"></div>
+</div>
+</div>
+    </div> 
+     <div class="w-full h-[10%]">
+ </div> 
+
+</div>
+
+
+<!-- whatsapp chart -->
+<div class="w-[35%] cont bg-gray-200 max-sm:h-[60vh] max-sm:w-[98%] cont h-full rounded-2xl max-sm:hidden">
+ <style>
+
+    /* .sidebar {
+      width: 300px;
+      flex-shrink: 0;
+      border-right: 1px solid #e9edef;
+      display: flex;
+      flex-direction: column;
+      background: #fff;
+    }
+
+    .sidebar-header {
+      padding: 18px 18px 14px;
+      border-bottom: 1px solid #e9edef;
+      background: #f0f2f5;
+    } */
+
+    .sidebar-header h2 {
+      font-size: 19px;
+      font-weight: 600;
+      color: #111b21;
+    }
+
+    .sidebar-header p {
+      font-size: 12px;
+      color: #667781;
+      margin-top: 3px;
+    }
+
+    .contacts { flex: 1; overflow-y: auto; }
+
+    .contact {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      padding: 12px 18px;
+      cursor: pointer;
+      border-bottom: 1px solid #f0f2f5;
+      transition: background 0.15s;
+      position: relative;
+    }
+
+    .contact:hover { background: #f5f6f6; }
+
+    .contact.active {
+      background: #f0f2f5;
+      border-left: 3px solid #25D366;
+      padding-left: 15px;
+    }
+
+    .avatar {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .contact-info { flex: 1; min-width: 0; }
+
+    .contact-name {
+      font-size: 14px;
+      font-weight: 500;
+      color: #111b21;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .contact-num {
+      font-size: 11px;
+      color: #667781;
+      margin-top: 2px;
+      font-family: 'Space Mono', monospace;
+    }
+
+    .wa-icon { flex-shrink: 0; }
+
+    /* ── Chat Area ── */
+    .chat-area {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      background: #efeae2;
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c8c0b0' fill-opacity='0.2'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* Empty state */
+    .chat-empty {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      color: #667781;
+      background: #f0f2f5;
+    }
+
+    .chat-empty .icon-wrap {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: #d9fdd3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .chat-empty h3 {
+      font-size: 20px;
+      font-weight: 300;
+      color: #41525d;
+    }
+
+    .chat-empty p {
+      font-size: 13px;
+      color: #667781;
+    }
+
+    /* Chat view */
+    #chatView {
+      display: none;
+      flex-direction: column;
+      flex: 1;
+      overflow: hidden;
+    }
+
+    .chat-header {
+      padding: 12px 18px;
+      border-bottom: 1px solid #e9edef;
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      background: #f0f2f5;
+      flex-shrink: 0;
+    }
+
+    .chat-header-info { flex: 1; }
+
+    .chat-header-name {
+      font-size: 15px;
+      font-weight: 600;
+      color: #111b21;
+    }
+
+    .chat-header-sub {
+      font-size: 12px;
+      color: #667781;
+      font-family: 'Space Mono', monospace;
+    }
+
+    .open-wa-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 20px;
+      background: #25D366;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 500;
+      font-family: 'DM Sans', sans-serif;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.15s;
+    }
+
+    .open-wa-btn:hover { background: #1ebe5d; }
+
+    /* Messages */
+    .messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .msg {
+      max-width: 68%;
+      padding: 7px 12px 5px;
+      border-radius: 8px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: #111b21;
+      word-break: break-word;
+      position: relative;
+    }
+
+    .msg.sent {
+      align-self: flex-end;
+      background: #d9fdd3;
+      border-bottom-right-radius: 2px;
+    }
+
+    .msg-footer {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 3px;
+      margin-top: 2px;
+    }
+
+    .msg-time {
+      font-size: 10px;
+      color: #667781;
+    }
+
+    .msg-ticks {
+      font-size: 12px;
+      color: #53bdeb;
+    }
+
+    /* Input area */
+    .chat-input-wrap {
+      flex-shrink: 0;
+      background: #f0f2f5;
+    }
+
+    .wa-hint {
+      font-size: 11px;
+      color: #667781;
+      text-align: center;
+      padding: 6px 16px 0;
+      background: #f0f2f5;
+    }
+
+    .chat-input-area {
+      padding: 10px 14px;
+      display: flex;
+      gap: 10px;
+      align-items: flex-end;
+    }
+
+    .msg-input {
+      flex: 1;
+      border: none;
+      border-radius: 22px;
+      padding: 10px 18px;
+      font-size: 14px;
+      font-family: 'DM Sans', sans-serif;
+      resize: none;
+      max-height: 120px;
+      min-height: 44px;
+      outline: none;
+      background: #fff;
+      color: #111b21;
+      line-height: 1.5;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+
+    .msg-input::placeholder { color: #aab0b7; }
+
+    .send-btn {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: #25D366;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.15s, transform 0.1s;
+      box-shadow: 0 1px 6px rgba(0,0,0,0.15);
+    }
+
+    .send-btn:hover { background: #1ebe5d; }
+    .send-btn:active { transform: scale(0.93); }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #ccc; border-radius: 4px; }
+
+    /* Responsive */
+    @media (max-width: 620px) {
+      body { padding: 0; align-items: stretch; }
+      .page { border-radius: 0; height: 100vh; }
+      .sidebar { width: 100%; position: absolute; z-index: 10; height: 100%; transition: transform 0.3s; }
+      .sidebar.hidden { transform: translateX(-100%); }
+      .chat-area { width: 100%; }
+    }
+  </style>
+
+
+<div class="page">
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <div class="sidebar-header ml-3 mt-1">
+      <h2>WhatsApp</h2>
+      <p>Click a contact to start chatting</p>
+    </div>
+    <div class="contacts" id="contactList"></div>
+  </div>
+
+  <!-- Chat Area -->
+  <div class="chat-area" id="chatArea">
+
+    <!-- Empty state -->
+    <div class="chat-empty" id="emptyState">
+      <div class="icon-wrap">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+          <path d="M22 4C12.06 4 4 12.06 4 22c0 3.2.84 6.2 2.32 8.8L4 40l9.44-2.28A17.9 17.9 0 0 0 22 40c9.94 0 18-8.06 18-18S31.94 4 22 4z" fill="#25D366"/>
+          <path d="M16.2 13.6c-.44-.96-1.3-.88-1.78-.88-.44 0-.96-.04-1.44-.04-.48 0-1.26.18-1.92.9-.66.72-2.52 2.46-2.52 6s2.58 6.96 2.94 7.44c.36.48 5.04 7.86 12.24 10.68 1.7.66 3.02.9 4.06.9 1.22 0 2.36-.3 3.2-.88 1.04-.68 1.5-1.88 1.68-2.42.18-.54.18-1 .1-1.1-.08-.1-.3-.18-.62-.34-.32-.16-1.92-.96-2.22-1.06-.3-.1-.52-.16-.74.18-.22.34-.84 1.06-1.04 1.28-.2.22-.4.24-.72.08-.32-.16-1.36-.5-2.6-1.6-1-.88-1.66-1.98-1.86-2.3-.2-.32-.02-.5.14-.66.14-.14.32-.38.5-.56.16-.18.22-.32.34-.54.12-.22.06-.42-.02-.58-.08-.16-.74-1.78-.98-2.46z" fill="#fff"/>
+        </svg>
+      </div>
+      <h3>WhatsApp Web</h3>
+      <p>Select a contact to send a message</p>
+    </div>
+
+    <!-- Active chat -->
+    <div id="chatView">
+      <div class="chat-header">
+        <div class="avatar" id="headerAvatar"></div>
+        <div class="chat-header-info">
+          <div class="chat-header-name" id="headerName"></div>
+          <div class="chat-header-sub" id="headerNum"></div>
+        </div>
+        <a class="open-wa-btn" id="openWaBtn" href="#" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 20 20" fill="none">
+            <circle cx="10" cy="10" r="10" fill="white" fill-opacity="0.3"/>
+            <path d="M10 3C6.13 3 3 6.13 3 10c0 1.28.34 2.48.93 3.52L3 17l3.56-1.02A6.97 6.97 0 0 0 10 17c3.87 0 7-3.13 7-7s-3.13-7-7-7z" fill="white"/>
+          </svg>
+          Open WhatsApp
+        </a>
+      </div>
+
+      <div class="messages" id="messages"></div>
+
+      <div class="chat-input-wrap">
+        <div class="wa-hint" id="waHint"></div>
+        <div class="chat-input-area">
+          <textarea class="msg-input" id="msgInput" placeholder="Type a message…" rows="1"></textarea>
+          <button class="send-btn" id="sendBtn" title="Send message">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" fill="white"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+  // ── Contact list — edit names & numbers here ──────────────────
+  const contacts = [
+    { name: "Amaka Obi",    number: "+2348012345678", bg: "#d9fdd3", color: "#0F6E56", initials: "AO" },
+    { name: "Chidi Nwosu",  number: "+2348098765432", bg: "#dbeafe", color: "#185FA5", initials: "CN" },
+    { name: "Fatima Bello", number: "+2347055551234", bg: "#fef3c7", color: "#854F0B", initials: "FB" },
+    { name: "Emeka Dike",   number: "+2349011112222", bg: "#fee2e2", color: "#993C1D", initials: "ED" },
+    { name: "Ngozi Eze",    number: "+2348133334444", bg: "#ede9fe", color: "#534AB7", initials: "NE" },
+    { name: "Tunde Adeyemi",number: "+2348055556666", bg: "#fce7f3", color: "#9D174D", initials: "TA" },
+  ];
+
+  let activeIndex = null;
+
+  // Helpers
+  function waLink(number, message) {
+    const clean = number.replace(/\D/g, '');
+    return `https://wa.me/${clean}${message ? '?text=' + encodeURIComponent(message) : ''}`;
+  }
+
+  function now() {
+    return new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+  }
+
+  // Render sidebar contacts
+  function renderContacts() {
+    const list = document.getElementById('contactList');
+    list.innerHTML = '';
+    contacts.forEach((c, i) => {
+      const div = document.createElement('div');
+      div.className = 'contact' + (activeIndex === i ? ' active' : '');
+      div.innerHTML = `
+        <div class="avatar" style="background:${c.bg};color:${c.color}">${c.initials}</div>
+        <div class="contact-info">
+          <div class="contact-name">${c.name}</div>
+          <div class="contact-num">${c.number}</div>
+        </div>
+        <svg class="wa-icon" width="22" height="22" viewBox="0 0 20 20" fill="none">
+          <circle cx="10" cy="10" r="10" fill="#25D366"/>
+          <path d="M10 3C6.13 3 3 6.13 3 10c0 1.28.34 2.48.93 3.52L3 17l3.56-1.02A6.97 6.97 0 0 0 10 17c3.87 0 7-3.13 7-7s-3.13-7-7-7z" fill="white"/>
+          <path d="M7.9 6.5c-.22-.48-.65-.44-.89-.44-.22 0-.48-.02-.72-.02-.24 0-.63.09-.96.45-.33.36-1.26 1.23-1.26 3s1.29 3.48 1.47 3.72c.18.24 2.52 3.93 6.12 5.34.85.33 1.51.45 2.03.45.61 0 1.18-.15 1.6-.44.52-.34.75-.94.84-1.21.09-.27.09-.5.05-.55-.04-.05-.15-.09-.31-.17-.16-.08-.96-.48-1.11-.53-.15-.05-.26-.08-.37.09-.11.17-.42.53-.52.64-.1.11-.2.12-.36.04-.16-.08-.68-.25-1.3-.8-.5-.44-.83-.99-.93-1.15-.1-.16-.01-.25.07-.33.07-.07.16-.19.25-.28.08-.09.11-.16.17-.27.06-.11.03-.21-.01-.29-.04-.08-.37-.89-.49-1.23z" fill="#25D366"/>
+        </svg>
+      `;
+      div.onclick = () => openChat(i);
+      list.appendChild(div);
+    });
+  }
+
+  // Open a chat
+  function openChat(i) {
+    activeIndex = i;
+    const c = contacts[i];
+
+    document.getElementById('emptyState').style.display = 'none';
+    const cv = document.getElementById('chatView');
+    cv.style.display = 'flex';
+    cv.style.flexDirection = 'column';
+    cv.style.flex = '1';
+    cv.style.overflow = 'hidden';
+
+    const av = document.getElementById('headerAvatar');
+    av.style.background = c.bg;
+    av.style.color = c.color;
+    av.style.width = '40px';
+    av.style.height = '40px';
+    av.style.borderRadius = '50%';
+    av.style.display = 'flex';
+    av.style.alignItems = 'center';
+    av.style.justifyContent = 'center';
+    av.style.fontSize = '14px';
+    av.style.fontWeight = '600';
+    av.style.flexShrink = '0';
+    av.textContent = c.initials;
+
+    document.getElementById('headerName').textContent = c.name;
+    document.getElementById('headerNum').textContent = c.number;
+    document.getElementById('openWaBtn').href = waLink(c.number, '');
+    document.getElementById('waHint').textContent =
+      '↗ Messages will open in WhatsApp for ' + c.number;
+    document.getElementById('messages').innerHTML = '';
+    document.getElementById('msgInput').value = '';
+    document.getElementById('msgInput').style.height = 'auto';
+    document.getElementById('msgInput').focus();
+
+    renderContacts();
+  }
+
+  // Send a message
+  function sendMessage() {
+    const input = document.getElementById('msgInput');
+    const text = input.value.trim();
+    if (!text || activeIndex === null) return;
+
+    const c = contacts[activeIndex];
+    const msgs = document.getElementById('messages');
+
+    // Append bubble
+    const bubble = document.createElement('div');
+    bubble.className = 'msg sent';
+    bubble.innerHTML = `
+      ${text}
+      <div class="msg-footer">
+        <span class="msg-time">${now()}</span>
+        <span class="msg-ticks">✓✓</span>
+      </div>
+    `;
+    msgs.appendChild(bubble);
+    msgs.scrollTop = msgs.scrollHeight;
+
+    // Clear input
+    input.value = '';
+    input.style.height = 'auto';
+
+    // Open WhatsApp with the message
+    window.open(waLink(c.number, text), '_blank');
+  }
+
+  // Event listeners
+  document.getElementById('sendBtn').addEventListener('click', sendMessage);
+
+  document.getElementById('msgInput').addEventListener('keydown', e => {
+    if (e.key === 'Enter' && !e.shiftKey) {
+      e.preventDefault();
+      sendMessage();
+    }
+  });
+
+  document.getElementById('msgInput').addEventListener('input', function () {
+    this.style.height = 'auto';
+    this.style.height = Math.min(this.scrollHeight, 120) + 'px';
+  });
+
+  // Init
+  renderContacts();
+</script>
+
+</div> 
+
+</section>
+
+
+<section class="w-full mt-2 flex justify-center gap-1.5 items-center max-sm:flex-col">
+<div class="w-[65%] max-sm:w-[98%] max-sm:h-[70%] h-full gap-1.5  flex justify-center items-center flex-col">
+
+<div class="w-full h-[80%] max-sm:h-[50vh] rounded-2xl bg-gray-200 cont">
+<div class="container cursor-pointer">
+
+  <!-- Line Chart -->
+  <div class="chart-container">
+    <canvas id="perfChart" role="img" aria-label="Line chart of student GP performance across academic levels and semesters.">
+      Student GP performance line chart across semesters.
+    </canvas>
+    <div class="tooltip" id="tooltip"></div>
+  </div>
+
+  <!-- Legend -->
+  <div class="legend">
+    <span><span class="legend-dot" style="background:#378add;"></span>First Semester</span>
+    <span><span class="legend-dot" style="background:#1d9e75; border-radius:2px; transform:rotate(45deg); display:inline-block;"></span>Second Semester</span>
+  </div>
+  <p class="hint">Click any data point on the chart to cycle its GP value up or down</p>
+</div>
+
+<!-- Chart.js CDN -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+
+<script>
+  // ─── Data ─────────────────────────────────────────────────────────────────
+  const levels = [100, 200, 300, 400];
+
+  const gpData = {};
+  levels.forEach(l => {
+    gpData[l] = { s1: 3.0, s2: 3.0 };
+  });
+
+  let currentLevel = 100;
+  let chart = null;
+
+  // ─── Helpers ──────────────────────────────────────────────────────────────
+  function getGrade(gp) {
+    if (gp >= 4.5) return ['A', 'high'];
+    if (gp >= 3.5) return ['B', 'high'];
+    if (gp >= 2.5) return ['C', 'mid'];
+    if (gp >= 1.5) return ['D', 'low'];
+    return ['F', 'low'];
+  }
+
+  // ─── Build Level Radio Buttons ────────────────────────────────────────────
+  function buildSelector() {
+    const sel = document.getElementById('levelSelector');
+    sel.innerHTML = '';
+    levels.forEach(l => {
+      const lbl = document.createElement('label');
+      lbl.className = 'level-btn' + (l === currentLevel ? ' active' : '');
+      lbl.innerHTML = `<input type="radio" name="level" value="${l}" ${l === currentLevel ? 'checked' : ''}> ${l} Level`;
+      lbl.querySelector('input').addEventListener('change', () => {
+        currentLevel = l;
+        document.querySelectorAll('.level-btn').forEach(b => b.classList.remove('active'));
+        lbl.classList.add('active');
+        updateAll();
+      });
+      sel.appendChild(lbl);
+    });
+  }
+
+  // ─── Update GP Cards ──────────────────────────────────────────────────────
+  function updateCards() {
+    const d = gpData[currentLevel];
+    const [g1, c1] = getGrade(d.s1);
+    const [g2, c2] = getGrade(d.s2);
+    document.getElementById('gpCards').innerHTML = `
+      <div class="sem-card">
+        <div class="sem-label">First Semester — ${currentLevel} Level</div>
+        <div class="sem-gp">${d.s1.toFixed(1)} <span>/ 5.0</span></div>
+        <span class="gp-badge badge-${c1}">Grade ${g1}</span>
+        <div class="sem-sub">Click chart point to adjust</div>
+      </div>
+      <div class="sem-card">
+        <div class="sem-label">Second Semester — ${currentLevel} Level</div>
+        <div class="sem-gp">${d.s2.toFixed(1)} <span>/ 5.0</span></div>
+        <span class="gp-badge badge-${c2}">Grade ${g2}</span>
+        <div class="sem-sub">Click chart point to adjust</div>
+      </div>`;
+  }
+
+  // ─── Build Chart Dataset Arrays ───────────────────────────────────────────
+  function buildChartData() {
+    const labels = [];
+    const s1Data = [];
+    const s2Data = [];
+    levels.forEach(l => {
+      labels.push(l + ' Lvl');
+      s1Data.push(gpData[l].s1);
+      s2Data.push(gpData[l].s2);
+    });
+    return { labels, s1Data, s2Data };
+  }
+
+  // ─── Initialise Chart ─────────────────────────────────────────────────────
+  function initChart() {
+    const { labels, s1Data, s2Data } = buildChartData();
+    const ctx = document.getElementById('perfChart').getContext('2d');
+
+    chart = new Chart(ctx, {
+      type: 'line',
+      data: {
+        labels,
+        datasets: [
+          {
+            label: 'First Semester',
+            data: s1Data,
+            borderColor: '#378add',
+            backgroundColor: '#378add',
+            pointBackgroundColor: levels.map((_, i) => i === levels.indexOf(currentLevel) ? '#185fa5' : '#378add'),
+            pointRadius: levels.map((_, i) => i === levels.indexOf(currentLevel) ? 9 : 6),
+            pointHoverRadius: 11,
+            borderWidth: 2.5,
+            tension: 0.38,
+            fill: false,
+            pointStyle: 'circle'
+          },
+          {
+            label: 'Second Semester',
+            data: s2Data,
+            borderColor: '#1d9e75',
+            backgroundColor: '#1d9e75',
+            pointBackgroundColor: levels.map((_, i) => i === levels.indexOf(currentLevel) ? '#0f6e56' : '#1d9e75'),
+            pointRadius: levels.map((_, i) => i === levels.indexOf(currentLevel) ? 9 : 6),
+            pointHoverRadius: 11,
+            borderWidth: 2.5,
+            tension: 0.38,
+            fill: false,
+            borderDash: [6, 3],
+            pointStyle: 'rectRot'
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: { enabled: false }
+        },
+        scales: {
+          y: {
+            min: 0.5,
+            max: 5.5,
+            ticks: {
+              stepSize: 0.5,
+              callback: v => (v % 1 === 0 ? v.toFixed(1) : ''),
+              color: '#888',
+              font: { size: 11 }
+            },
+            grid: { color: 'rgba(0,0,0,0.06)' },
+            title: {
+              display: true,
+              text: 'Grade Point (GP)',
+              color: '#888',
+              font: { size: 12 }
+            }
+          },
+          x: {
+            ticks: { color: '#888', font: { size: 12 }, autoSkip: false },
+            grid: { color: 'rgba(0,0,0,0.04)' },
+            title: {
+              display: true,
+              text: 'Academic Level',
+              color: '#888',
+              font: { size: 12 }
+            }
+          }
+        },
+        onClick(evt) {
+          const pts = chart.getElementsAtEventForMode(evt, 'nearest', { intersect: true }, true);
+          if (!pts.length) return;
+
+          const { datasetIndex, index } = pts[0];
+          const lvl = levels[index];
+          const key = datasetIndex === 0 ? 's1' : 's2';
+
+          // Cycle GP value up by 0.5, wrap back to 1.0 after 5.0
+          let val = parseFloat((gpData[lvl][key] + 0.5).toFixed(1));
+          if (val > 5.0) val = 1.0;
+          gpData[lvl][key] = val;
+
+          // Switch active level to clicked point
+          currentLevel = lvl;
+          document.querySelectorAll('.level-btn').forEach((b, i) => {
+            b.classList.toggle('active', levels[i] === currentLevel);
+            b.querySelector('input').checked = levels[i] === currentLevel;
+          });
+
+          updateAll();
+          showTooltip(evt, datasetIndex, index);
+        },
+        onHover(evt, pts) {
+          evt.native.target.style.cursor = pts.length ? 'pointer' : 'default';
+        }
+      }
+    });
+  }
+
+  // ─── Show Custom Tooltip ──────────────────────────────────────────────────
+  function showTooltip(evt, dsIdx, ptIdx) {
+    const tt = document.getElementById('tooltip');
+    const sem = dsIdx === 0 ? 'Semester 1' : 'Semester 2';
+    const lvl = levels[ptIdx];
+    const key = dsIdx === 0 ? 's1' : 's2';
+    const val = gpData[lvl][key];
+    const [g] = getGrade(val);
+
+    tt.innerHTML = `<strong>${lvl} Level — ${sem}</strong><br>GP: ${val.toFixed(1)} &nbsp; Grade: ${g}`;
+    const canvasRect = document.getElementById('perfChart').getBoundingClientRect();
+    tt.style.left = Math.min(evt.native.offsetX + 14, canvasRect.width - 150) + 'px';
+    tt.style.top  = Math.max(evt.native.offsetY - 50, 0) + 'px';
+    tt.style.display = 'block';
+    setTimeout(() => { tt.style.display = 'none'; }, 2400);
+  }
+
+  // ─── Update Chart Data ────────────────────────────────────────────────────
+  function updateChart() {
+    const { s1Data, s2Data } = buildChartData();
+    const activeIdx = levels.indexOf(currentLevel);
+
+    chart.data.datasets[0].data = s1Data;
+    chart.data.datasets[0].pointRadius = levels.map((_, i) => i === activeIdx ? 9 : 6);
+    chart.data.datasets[0].pointBackgroundColor = levels.map((_, i) => i === activeIdx ? '#185fa5' : '#378add');
+
+    chart.data.datasets[1].data = s2Data;
+    chart.data.datasets[1].pointRadius = levels.map((_, i) => i === activeIdx ? 9 : 6);
+    chart.data.datasets[1].pointBackgroundColor = levels.map((_, i) => i === activeIdx ? '#0f6e56' : '#1d9e75');
+
+    chart.update('active');
+  }
+
+  // ─── Master Update ────────────────────────────────────────────────────────
+  function updateAll() {
+    updateCards();
+    updateChart();
+  }
+
+  // ─── Init ─────────────────────────────────────────────────────────────────
+  buildSelector();
+  updateCards();
+  initChart();
+</script>
+</div> 
+<div class="w-full max-sm:h-full h-[20%] rounded-2xl flex justify-center items-center bg-gray-200 cont">
+<div class="w-[98%] h-full flex justify-center items-center flex-col">
+  <div class="w-full bg-gray-200 max-sm:h-[20vh] max-sm:w-[98%] cont h-full rounded-2xl">
+<div class="card flex justify-center text-center w-[98%] text-black mt-1.5  h-full">
+    <div class="list flex gap-2.5 flex-col w-[98%]" id="list"></div>
+</div>
+</div> 
+</div>
+</div>
+</div> 
+</div>
+
+<div class="w-[35%] h-full font-bold bg-gray-200 flex justify-center items-center  max-sm:w-[98%] max-sm:h-[60vh] cont rounded-2xl">
+<div class="wrap w-[95%] cursor-pointer h-full">
+   <div class="clock mt-1.5" id="clock"></div>
+
+    <div class="card mt-3">
+    <label>Scheduled Purpose</label> <br>
+    <input class="mt-1.5 w-[96%] h-7.5 border text-center border-blue-600 rounded-2xl" id="title" type="text" placeholder="Examination prep!">
+    
+    <div class="row mt-1.5">
+      <div class="mt-2.5">
+        <label>Date</label> <br>
+        <input class="flex items-center justify-center mt-1.5 w-[96%] h-7.5 rounded-2xl border border-blue-600 rounded-2xls" id="date" type="date">
+      </div>
+      <div><br>
+        <label>Time</label> <br>
+        <input class="mt-1.5 w-[96%] h-7.5 flex justify-center items-center rounded-2xl border border-blue-600 rounded-2xls" id="time" type="time">
+      </div>
+    </div>
+    <br>
+    <label>Course Title/Description</label>
+    <textarea class="mt-1.5 w-[96%] text-center h-7.5 rounded-2xl border border-blue-600" id="desc" rows="2" placeholder="Any details..."></textarea>
+    
+    <button class="mt-1.5 w-[96%] h-7.5 rounded-2xl cursor-pointer text-white bg-[#00B751] rounded-2xls" id="addBtn">Add Schedule</button>
+    <p class="note">Tap anywhere once to enable sound + notifications</p>
+  </div>
+</div>
+</div>
+</section>
+
+<section class="w-full h-5 mt-4.5">
+<div class="toast w-[90%] flex justify-center items-center h-full" id="toast"></div>
+</section>
+
+    </section>
+
+
+    <script src="./function.js"></script>
+    <script src="./in.js"></script>
+</body>
+</html>

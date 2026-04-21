@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT FEES ADVICING SYSTEM</title>
+    <link rel="stylesheet" href="./output.css">
+    <link rel="stylesheet" href="./style.css">
+  <!--  icons -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body class="w-full h-screen flex justify-center items-center bg-[#FBFBFB] ">
+  <!-- section one -->
+    <section id="box" class="w-[20%] max-sm:w-[70%] p-1 max-sm:h-full gap-1.5 h-screen  max-sm:absolute max-sm:ml-[-30%] transition max-sm:hidden flex justify-center items-center flex-col stay">
+<div class="w-[99%] h-[18%] bg-[#00B751] rounded-3xl flex justify-center items-center">
+<img src="./tools/paau.jpg" class="w-[40%]" alt="">
+</div>
+<div class="w-[99%] h-[82%] bg-[#00B751] rounded-3xl flex items-center justify-center flex-col gap-2">
+
+   <!-- 1 -->
+    <div class="w-[97%] h-[10%] flex items-center text-white">
+        
+<h1 class="flex gap-3.75 ml-1.5 font-bold"> <i class="fa fa-columns"></i>  <a href="./Dashboard.html">Dashboard</a></h1>
+    </div>
+    <!-- 2 -->
+ <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-list"></i>  <a href="./Course List.html">Course List</a></h1>
+    </div>
+    <div class="w-[97%] h-[10%] flex items-center text-white">
+<h1 class="flex gap-3.75 ml-1.5"><i class="fa fa-book"></i> <a href="./E-Learing.html">E-Learning</a></h1>
+    </div>
+    <!-- 3 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-line-chart"></i>  <a href="./Calculate.html">CGPA Information</a></h1>
+    </div>
+    <!-- 4 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-server"></i>  <a href="./Registration.html">Course Registration</a></h1>
+    </div>
+    <!-- 5 -->
+    <!-- 6 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-key"></i>  <a href="./Registered.html">Course Registered</a></h1>
+    </div>
+    <!-- 7 -->
+   <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-tag"></i>  <a href="./Rules and Regulation.html">Departmental R&R</a></h1>
+    </div>
+    <!-- 9 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-user-o"></i>  <a href="./Student Fees AD.html">Shool Fees Advising</a></h1>
+    </div>
+    <!-- 10 -->
+       <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="current flex gap-3.75 ml-1.5"> <i class="fa fa-key"></i>  <a href="./Career path.html">Career Path</a></h1>
+    </div>
+     
+</div>
+
+
+
+    </section>
+
+    <!-- section two -->
+
+    <section class="w-[80%] h-full bg-[#FBFBFB] max-sm:w-full scroll">
+<header class="w-full h-[10%] p-1 flex justify-center items-center">
+<div class="w-[98%] h-full flex justify-center items-center">
+    <div class="w-[40%] h-full flex items-center max-sm:block " >
+
+        
+<div id="mySidenav" class="sidenav max-sm:block flex flex-col justify-center items-center ">
+
+
+  <div class="w-[99%] h-[18%] bg-[#00B751] rounded-3xl flex justify-center items-center ">
+<img src="./tools/paau.jpg" class="w-[20%]" alt="">
+  <a href="javascript:void(0)" class="closebtn justify-end" onclick="closeNav()">&times;</a>
+</div>
+<div class="w-[99%] h-[82%] bg-[#00B751] mt-1 rounded-3xl flex items-center justify-center flex-col gap-2">
+   <!-- 1 -->
+    <div class="w-[97%] h-[10%] flex items-center text-white">
+        
+<h1 class="flex gap-3.75 ml-1.5 font-bold"> <i class="fa fa-columns"></i>  <a href="./Dashboard.html">Dashboard</a></h1>
+    </div>
+       <div class="w-[97%] h-[10%] flex items-center text-white">
+<h1 class="flex gap-3.75 ml-1.5"><i class="fa fa-book"></i> <a href="./E-Learing.html">E-Learning</a></h1>
+    </div>
+    <!-- 2 -->
+ <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-list"></i>  <a href="./Course List.html">Course List</a></h1>
+    </div>
+    <!-- 3 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-line-chart"></i>  <a href="./Calculate.html">CGPA Information</a></h1>
+    </div>
+    <!-- 4 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-server"></i>  <a href="./Registration.html">Course Registration</a></h1>
+    </div>
+    <!-- 5 -->
+ <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-tag"></i>  <a href="./Rules and Regulation.html">Departmental R&R</a></h1>
+    </div>
+    <!-- 7 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-user-o"></i>  <a href="./Student Fees AD.html">Shool Fees Advising</a></h1>
+    </div>
+    <!-- 8 -->
+       <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="current flex gap-3.75 ml-1.5"> <i class="fa fa-key"></i>  <a href="./Career path.html">Career Path</a></h1>
+    </div>
+</div>
+
+
+</div>
+<span class="max-sm:block hidden" id="sp" style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776;</span>
+
+    </div>
+  <div class="w-[30%] h-full flex items-center justify-center">
+<div class="w-[90%] text-white h-[90%] rounded-2xl flex-col flex font-bold p-1">
+<!-- <h1 class="ml-1.5">
+Semester
+<p class="font-extralight">
+   First
+</p>
+</h1> -->
+</div>
+    </div>
+    <div class="w-[30%] h-full flex items-center justify-center">
+<div class="w-[90%] flex justify-center items-center text-white h-[90%] bg-[#00B751] rounded-2xl flex-col flex font-bold text-[1.7vh] p-1">
+<h1 class="ml-1.5">Session
+<p class="font-extralight">
+    2025/2026
+</p>
+</h1>
+</div>
+    </div>
+</div>
+</header>
+<section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+    <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+<h1 class="mb-1.5 mt-1.5 ml-1">
+ <strong>What is computer science? </strong>  
+<p>
+  Computer science is the study of computers, including their hardware and software. It is a broad field that encompasses all aspects of computing, including figuring out new ways to solve problems using computers and improving how computers work. Computers use data structures and algorithms to do complex computing. The study of computer science advances those capabilities while improving upon and inventing new computing machinery that can improve lives.
+   
+</p>
+</h1>
+ </div>
+</section>
+
+<!-- methods line -->
+ <section class="w-full rounded-3xl flex justify-center items-center mt-1.5 mb-5">
+    <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+   <h1 class="mb-1.5 mt-1.5 ml-1">
+   <strong>
+     Theoretical vs. practical computer science
+   </strong>
+    <p>
+      Theoretical computer science is a discipline within computer science that focuses on mathematics. While other disciplines focus on the practical application of computer science for the creation of better computers or software, theoretical computer science focuses on more abstract ideas like perfecting algorithms or studying the properties of codes and their benefits for specific applications. Both are necessary for the advancement of computer science as a field because to have progress in practical computer science, the field relies on the development of possibilities of computational ability through theoretical computer science.
+  
+    </p>
+ </h1>
+</div>
+ </section>
+
+ <section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <strong>
+1. Artificial intelligence
+    </strong>
+    <p>
+Artificial intelligence, or AI, is the study and design of systems that can function autonomously from human input. Examples of AI are programs that offer music recommendations based on your previous listening habits or programs that can play complex games like chess against a human competitor. Some AI studies focus on creating machines that can perform human tasks like visual perception or speech recognition. Machine learning is a subset of AI that focuses specifically on the possibility of creating a machine that can use algorithms and programming to mirror the processes of the human mind.
+ </p>
+  </h1>
+  
+        <section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <strong>
+Programming languages and tools needed to be an AI developer 
+    </strong>
+    <p>
+
+To become an AI developer in 2026, you must master a combination of programming languages, machine learning frameworks, and AI-driven development tools. Python is the undisputed leader for AI, supplemented by high-performance languages like C++ and Rust for production, and JavaScript for web-based AI applications.
+Frameworks
+PyTorch: The go-to framework for research and development, favored for its dynamic computational graph, holding a major share of production workloads in 2026.TensorFlow/Keras: Google's framework, which is widely used for building and deploying large-scale, production-ready AI models.Hugging Face Transformers: The industry standard for Natural Language Processing (NLP) and generative AI.Scikit-learn: Necessary for traditional machine learning algorithms like regression, classification, and clustering.LangChain/LangGraph: Essential for building applications with Large Language Models (LLMs).
+Platform 
+GitHub Copilot & Cursor: AI-powered IDEs that enable "vibe coding" and provide intelligent code completion and refactoring.Claude Code: A terminal-based agent that is superior for logic-heavy tasks and searching/replacing across large codebases.Replit: A popular cloud IDE that supports AI agents to generate, test, and deploy applications.Hugging Face: A massive repository for accessing and sharing pretrained AI models.Google Vertex AI & Azure AI Studio: Comprehensive platforms for managing the end-to-end AI lifecycle (MLOps).
+    </p>
+  </h1>
+       </div>
+</section>
+       </div>
+
+</section>
+
+
+<section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <strong>
+2. Programming languages and logic
+    </strong>
+    <p>
+Programming languages are an integral part of computer science because most other disciplines use programming languages to function. To use a computer, the programmer translates commands into a specific programming language the computer can read. The study of programming languages and logic focuses on designing these languages as well as analyzing them and characterizing and classifying their individual features. Practical application of this study includes optimizing these languages so they can write complex programs using the smallest amount of code that the computer can understand.
+Programming languages and tools needed to be an AI developer 
+    </p>
+  </h1>
+
+  <section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%] ">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <p>
+<p>
+  1. Classification by Level of AbstractionThis refers to how close a language is to the computer hardware versus human speech.Low-Level Languages: These offer direct control over hardware and memory but are difficult for humans to read.Machine Language: The most basic form, consisting of binary (0s and 1s) that a CPU executes directly.Assembly Language: Uses short mnemonic codes (like ADD or MOV) instead of raw binary, requiring an assembler to translate it into machine code.High-Level Languages: These use human-like syntax and English words, making them easier to learn and maintain. Examples include Python, Java, and C#.
+</p> 
+<p>
+  2. Classification by ParadigmA paradigm is a specific style or "way" of programming. Many modern languages, like Python and C++, are multi-paradigm.Procedural Programming: Focuses on a sequence of step-by-step instructions or "procedures" (e.g., C, BASIC).Object-Oriented Programming (OOP): Organizes code around "objects" that contain both data and behavior. Key examples include Java and Ruby.Functional Programming: Treats computation as the evaluation of mathematical functions, avoiding changing state or mutable data (e.g., Haskell, Erlang).Logic Programming: Based on formal logic; the programmer provides facts and rules, and the computer makes inferences (e.g., Prolog).Scripting Languages: Primarily used to automate tasks or manage dynamic web content; they are usually interpreted rather than compiled (e.g., JavaScript, PHP, Bash).
+</p>
+<p>
+  3. Classification by Execution MethodCompiled Languages: The entire source code is translated into machine code by a compiler before execution, making them generally faster (e.g., C++, Rust, Go).Interpreted Languages: Code is read and executed line-by-line by an interpreter at runtime, offering more flexibility and platform independence (e.g., Python, Ruby).
+</p>
+<p>
+  4. Classification by Use CaseWeb Development: Front-end (HTML, CSS, JavaScript) focuses on user interfaces, while Back-end (PHP, Python, Java) handles server-side logic and databases.Systems Programming: Used for building operating systems and drivers where high performance is critical (e.g., C, Rust).Data Science & AI: Specialized for statistical analysis and machine learning (e.g., Python, R, Julia).Database Management: Specialized languages like SQL used to interact with and query relational databases.
+</p>
+
+To become a computer logic thinker, focus on decomposition (breaking complex problems into smaller parts), algorithmic design (creating step-by-step solutions), and pattern recognition. Key skills include data structures/algorithms study, consistent coding practice, debugging, and analyzing others' code to build logical, efficient, and structured solutions
+    </p>
+  </h1>
+       </div>
+</section> 
+       </div>
+  </section>
+<section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <strong>
+3. Scientific computing applications
+    </strong>
+    <p>
+Scientific computing applications is a study of computer science that uses computer algorithms and modeling capabilities to predict the outcome of scientific experiments that scientists can't conduct physically. Some situations where scientific experiments need to be conducted through models are: <br>
+Big in scale: Some scientific experiments or research are simply too big to conduct an experiment accurately outside of a digital model, such as predicting the progress of climate change and its effects. <br>
+Dangerous: Some materials or chemical reactions may be too dangerous or unethical to conduct in-person, like experimenting with toxic or radioactive chemicals.
+Expensive: Some experiments or research are too expensive or time-consuming. Using scientific computing can help to speed up these processes for a fraction of the cost, such as repeatedly crash testing aircraft for safety optimization. <br> 
+Scientific computing is multidisciplinary because it includes people who are experts in the field that require the model, as well as the computer scientist to build the algorithms.
+    </p>
+  </h1>
+       </div>
+</section>
+
+<section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <strong>
+
+4. Theory of computation
+    </strong>
+    <p>
+Theory of computation is a discipline that focuses on determining what problems computational algorithms solve and if can they solve them completely or partially. The ultimate purpose of this subject is to determine what the fundamental capabilities and limitations of computers are. There are three major branches of this subject:
+<br> Automata theory and formal languages: Automata theory is the study of abstract machines called automata, which computer scientists use to describe and analyze the behavior of computer systems.
+<br> Computability theory: Computability theory, or recursion theory, is the study of what decision problems a computer program can and cannot solve. A decision problem is a yes or no question that can have an infinite number of factors. For example, if a computer can determine whether numbers in a set are even or odd, no matter what the numbers are, that would be a decision problem the computer can solve.
+<br>Computational complexity: Computational complexity focuses on how much time and memory different algorithms require. The more resources the algorithm requires, the more complex it is.
+Careers under theory of computation 
+<br>Top Career Paths in Theory of Computation
+<br>Research Scientist (Theoretical Computer Science): Focuses on computational complexity, algorithm design, and theoretical models.
+<br>Cryptographer / Security Researcher: Develops algorithms for data encryption and security, particularly in lattice-based cryptography.
+<br>Algorithm Engineer/Designer: Develops efficient algorithms for complex, large-scale problems in industry.
+<br>Machine Learning/AI Researcher: Applies discrete mathematics, linear algebra, and theoretical models to develop artificial intelligence systems.Quantum Computing Researcher: Works on quantum mechanics and algorithms.
+<br>Academic Researcher/Lecturer: Teaches computer science fundamentals, algorithm theory, and conducts academic research.
+<br>System Architect/Performance Analyst: Uses performance modeling to design efficient hardware and software systems.
+    </p>
+  </h1>
+       </div>
+</section>
+
+<section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <strong>
+5. Data structures and algorithms
+    </strong>
+    <p>
+This discipline focuses on the way data structures and algorithms can interact and how computer scientists can improve them to create better computer programs. A data structure is a location where you can organize and store data. An algorithm is a set of tasks you can command from a computer. You can use an algorithm to retrieve and perform computations on the data, which creates a computer program. The focus of this discipline is to study the overlap of these two functions and optimize them. <br>
+Top Career Paths for DSA <br>
+<br> Experts Software Developer / Engineer: This is the most common path. Developers use DSA to write efficient, scalable code for applications. Senior roles like Software Architect require advanced knowledge to design complex system infrastructures.
+<br>Machine Learning (ML) / AI Engineer: These professionals design and optimize mathematical models and predictive algorithms. Expertise in trees, graphs, and optimization algorithms is essential for building systems that learn from data.Data Engineer: They build and manage the data pipelines and transfer networks that allow other roles to access high-quality data. DSA is critical for optimizing data storage and retrieval processes.
+<br>Quantitative Developer / Analyst: Common in high-frequency trading and finance, these roles require implementing complex real-time execution algorithms and mathematical models to assess financial risks.
+<br>Systems Architect: These experts design large-scale IT systems, ensuring they are reliable and scalable. Deep DSA knowledge is necessary for making architectural decisions that impact system performance.
+<br>Research Scientist: Often in academia or corporate R&D (e.g., OpenAI or DeepMind), these professionals research and invent new data structures and state-of-the-art algorithms for fields like biochemistry or quantum computing.Cybersecurity Analyst: These professionals use algorithms to identify vulnerabilities, detect patterns in malicious traffic, and secure critical infrastructure.
+    </p>
+  </h1>
+       </div>
+</section>
+<section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <strong>
+6. Computer architecture and organization
+    </strong>
+    <p>
+This discipline focuses on the study, design, implementation and operation of a computer system. Architecture focuses on how the design of hardware like computers, storage devices and network connection components store programs, transmit data and facilitate connections with other devices. Organization is how those components connect and how to optimize those connections.
+ <br> Top career under computer architecture <br>
+<br>1. Computer Architect (System Architect)Role: Designs the overall structure of computer systems, including CPUs, memory hierarchies, and data processors. They bridge hardware and software, focusing on performance, power efficiency, and functionality. Specialties: System Design (hardware), Instruction Set Architecture (ISA), and Microarchitecture (logic design).Average Salary: ~$224,334 per year (varies significantly by experience).
+<br>2. Computer Hardware EngineerRole: Researches, designs, develops, and tests computer components such as processors, circuit boards, and memory devices.Focus: They often work on prototyping new systems and ensuring hardware is compatible with updated software.Average Salary: ~$145,500 per year.
+<br>3. VLSI Design/Verification EngineerRole: Specializes in Very Large Scale Integration (VLSI) design, working on the front-end or back-end of chip development.Focus: Involves RTL (Register Transfer Level) design, physical design, and verification to ensure processors function correctly before manufacturing.
+<br>4. Embedded Systems EngineerRole: Integrates software with hardware in specialized devices, such as automotive controls, IoT devices, and medical instruments.Focus: Firmware development, microcontrollers, and real-time operating systems.
+<br>5. Performance Modeling/Simulation EngineerRole: Uses simulation tools to model the performance and power consumption of a processor before it is built.Focus: Identifying bottlenecks in system design and optimization.
+<br>6. Cloud Solutions Architect (Hardware-Focused)Role: Designs the high-performance infrastructure that powers cloud platforms (AWS, Azure, Google Cloud), focusing on hardware selection, networking, and data center efficiency.
+<br>7. AI Accelerator ArchitectRole: A specialized, high-growth field designing chips and hardware architectures (e.g., TPUs, GPUs) specifically optimized for artificial intelligence and machine learning workloads.Key Skills for SuccessLanguages: Proficiency in C, C++, Assembly, and HDL (Hardware Description Languages) like Verilog or VHDL.Knowledge: Computer organization, memory management, cache design, and parallel computing.Education: Bachelor's for entry-level, but Masters or Ph.D. is usually required for high-level microarchitecture design.
+    </p>
+  </h1>
+       </div>
+</section>
+
+
+<section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <strong>
+7. Computer networks
+    </strong>
+    <p>
+The study of computer networks focuses on the analysis, design and implementation of networks that link computers together. For example, the internet is a type of network that links computers together. Computer scientists study how to develop these links using different connections, like light signals or radio waves. They also work to develop protocols that establish limitations and protections for these networks.
+<br>Top Career Paths in Computer Networks<br>
+<br>Network Architect (or Network Engineer): Responsible for designing and implementing complex data communication networks, including LANs, WANs, and intranets, often leading to roles like Network Security Engineer or Cloud Architect.
+<br>Cybersecurity Analyst/Engineer: Focuses on protecting network infrastructure from security breaches, malware, and unauthorized access. This role is in high demand, with significant salary growth and a projected job growth of 32%.
+<br>Cloud Engineer/Architect: Manages and optimizes cloud-based networking (AWS, Azure, Google Cloud), essential for remote work and cloud-native application delivery.
+<br>Network Administrator/Systems Engineer: Maintains daily operations of servers, LANs, and WANs, providing a solid, high-paying career path in server management and network reliability.
+<br>DevOps Engineer: Bridges network operations and software development, focusing on automating network provisioning, infrastructure as code, and CI/CD pipelines.
+    </p>
+  </h1>
+       </div>
+</section>
+
+
+
+<section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <strong>
+8. Computer security in cryptography
+ </strong>
+    <p>
+This discipline of computer science focuses on how to protect information stored on computers. This can include creating hardware that is more difficult to tamper with but mostly includes creating software that is invulnerable to theft, destruction, fraud or access by an unauthorized user. Cryptography is a part of computer security developed to protect data. It is the practice of using algorithms to encrypt information by translating it from its natural state into a hard-to-decipher pattern using a set of rule-based computations, as well as using algorithms to decrypt data.
+    </p>
+  </h1>
+       </div>
+</section>
+<section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <strong>
+9. Databases and data mining
+    </strong>
+    <p>
+The study of databases and data mining focuses on how computer scientists organize and store data. Big data is a term for large sets of data that are collected from a specific source. An example of big data would be the location data, browsing habits and app usage that cell phones collect to aid their users. Data mining is combing through that data to identify patterns. One important emphasis of this discipline is to create database structures that allow for the efficient organization and recall of data from a big data set, as well as facilitating easy and quick data mining.
+    </p>
+  </h1>
+       </div>
+</section>
+<section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <strong>
+10. Computer graphics and visualization
+    </strong>
+    <p>
+This discipline of computer science focuses on the display of computer systems and the control of images on the computer screen. This includes studying and improving the hardware capabilities of a computer. It also handles:
+<br>Rendering: Generating a realistic image from a two-dimensional model using a computer program.
+<br>Modeling: Generating probable outcomes based on a set of criteria.
+<br>Animation: Creating the effect of movement through a sequence of still images on a display screen.
+<br>Visualization: Interpreting data into a graphic form and interacting with the data to manipulate the graphic. 
+    </p>
+  </h1>
+       </div>
+</section>
+
+<section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <strong>
+11. Image and sound processing
+    </strong>
+    <p>
+Image and sound processing focuses on studying the forms that information can take and how to interpret and process that information. Image processing is when you use a digital computer to interpret an image as a set of data that you can manipulate. Manipulating the set of data can create more exact changes to the image than altering it manually. A digital computer can manipulate sound and other forms of information with the same process. Studying how to translate images and sound into data sets accurately and then manipulating those sets is the primary purpose of this discipline.
+    </p>
+  </h1>
+       </div>
+</section>
+
+
+<section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <strong>
+12. Concurrent, parallel and distributed computing
+    </strong>
+    <p>
+This discipline is the study of computers and networks that have multiple computations happening at once. The central question of this topic is how to design machines or strategies that can improve the speed and correctness with which these simultaneous tasks occur. Concurrent computing is when multiple computations happen once. Computer scientists can improve concurrent computing is through a distributed system, which is when multiple computers connect to a network and process individual computations at one time.
+    </p>
+  </h1>
+       </div>
+</section>
+
+<section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <strong>
+13. Human-computer interaction
+    </strong>
+    <p>
+This topic within computer science focuses on how users interact with computers and the user interface that facilitates this interaction. The central aim of this discipline is to construct hardware and software that makes using the computer easy and manageable for its user, without insisting on their knowing computer science. This discipline incorporates user psychology, anthropology and engineering because it focuses on interpreting users' instincts and expectations. Then, computer scientists construct hardware and software that meets those expectations.
+    </p>
+  </h1>
+       </div>
+</section>
+
+<section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <strong>
+14. Software engineering
+    </strong>
+    <p>
+Software engineering focuses on using engineering approaches to the theory and practice of building software systems. The cost and time involved in developing complex software includes teams of computer scientists. The process of software engineering consists of:
+Development of requirements
+Analysis of possibilities
+Design
+Construction
+Validation or checking to make sure it meets requirements
+Deployment of the software
+Operation
+Maintenance
+    </p>
+  </h1>
+       </div>
+</section>
+
+<section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <strong>
+15. Information and coding theory
+</strong>
+    <p>
+Information theory studies the transmission and processing of information. Coding theory studies how to translate information into codes that can transmit information, as well as how to reduce the error rate when transmitting data and how fast a computer can process a digital signal. In this discipline, computer scientists use codes to determine the limits of how much they can compress, store or transmit data.
+    </p>
+  </h1>
+
+   <section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <p>
+1. Cryptographer / Security EngineerRole: Designing encryption algorithms, cryptographic protocols, and secure communication channels to protect data, directly utilizing coding theory principles. <br>
+Salary/Outlook: High-paying role, with 2024–2030 growth projections up to 28–35%. <br>
+Key Skills: Cryptography, mathematics, number theory, data structure. <br>
+  ComputerScience.org +22. Information Security AnalystRole: Protecting networks and systems from cyber threats, implementing security measures like encryption, and conducting risk assessments. <br>
+  Median Salary: ~$120,000–$125,000+ per year. <br>
+   Key Skills: Ethical hacking, encryption, network security. Coursera +13. <br>
+    Machine Learning Engineer (ML Engineer)Role: Building AI algorithms that allow computers to learn from data without explicit programming, utilizing information theory to optimize model accuracy. <br>
+     Median Salary: ~$150,000+ per year. <br>
+      Key Skills: Python, TensorFlow, data modeling, neural networks. GBS Malta +24. <br>
+       Data ScientistRole: Leveraging statistical analysis, coding, and information theory to analyze complex datasets, create predictive models, and drive business strategy. <br>
+        Median Salary: ~$115,000–$119,000+ per year.Key Skills: SQL, Python, R, statistical modeling. Coursera +25. <br>
+         Communication System Engineer (Signal Processing)Role: Applying coding theory to design error-correcting codes, data compression algorithms, and modulation schemes for telecommunications, internet, and data storage systems.
+    </p>
+  </h1>
+       </div>
+</section>
+ <section class="w-full rounded-3xl flex justify-center items-center mt-1.5">
+       <div class="rounded-3xl border border-fuchsia-200 p-1.5 w-[96%]">
+  <h1 class="mb-1.5 mt-1.5 ml-1">
+    <p> 
+Key Skills: Digital signal processing (DSP), Information theory, MATLAB, C++. Indeed +26. 
+<br>Blockchain DeveloperRole: Designing decentralized systems and smart contracts using cryptographic protocols and coding theory to ensure data immutability and security.Key Skills: Solidity, Rust, cryptography, distributed systems. Bay Atlantic University - Washington, D.C.7. Computer and Information 
+<br>Research ScientistRole: Developing new technologies and discovering innovative uses for existing computing technology, often working on fundamental advancements in information handling.
+<br>Median Salary: ~$145,000+ per year.Key Skills: High-level algorithm design, research, computational theory. 
+<br>ComputerScience.org +1Key Skills for Top RolesCore Disciplines: Coding Theory (Error Correction, Cryptography), Information Theory (Entropy, Compression), Mathematics (Number Theory, Probability).Programming Languages: Python, C++, Java, Rust (for blockchain).
+<br>Background: Often requires a bachelor's or master’s degree in Computer Science, Mathematics, or Electrical Engineering.
+    </p>
+  </h1>
+       </div>
+</section>
+       </div>
+
+</section>
+<p class="mb-3.5">
+</p>
+</section> 
+
+    <script src="./function.js"></script>
+</body>
+</html>

@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Registration Portal</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./output.css">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./anoth.css">
+      <!--  icons -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+<body class="w-full h-screen flex justify-center items-center bg-[#FBFBFB] ">
+
+  <!-- section one -->
+    <section id="box" class="w-[20%] max-sm:w-[70%] p-1 max-sm:h-full gap-1.5 h-screen  max-sm:absolute max-sm:ml-[-30%] transition max-sm:hidden flex justify-center items-center flex-col stay">
+<div class="w-[99%] h-[18%] bg-[#00B751] rounded-3xl flex justify-center items-center">
+<img src="./tools/paau.jpg" class="w-[40%]" alt="">
+</div>
+<div class="w-[99%] h-[82%] bg-[#00B751] rounded-3xl flex items-center justify-center flex-col gap-2">
+
+   <!-- 1 -->
+    <div class="w-[97%] h-[10%] flex items-center text-white">
+        
+<h1 class="flex gap-3.75 ml-1.5 font-bold"> <i class="fa fa-columns"></i>  <a href="./Dashboard.html">Dashboard</a></h1>
+    </div>
+    <!-- 2 -->
+ <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-list"></i>  <a href="./Course List.html">Course List</a></h1>
+    </div>
+    <div class="w-[97%] h-[10%] flex items-center text-white">
+<h1 class="flex gap-3.75 ml-1.5"><i class="fa fa-book"></i> <a href="./E-Learing.html">E-Learning</a></h1>
+    </div>
+    <!-- 3 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-line-chart"></i>  <a href="./Calculate.html">CGPA Information</a></h1>
+    </div>
+    <!-- 4 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="current flex gap-3.75 ml-1.5"> <i class="fa fa-server"></i>  <a href="./Registration.html">Course Registration</a></h1>
+    </div>
+    <!-- 5 -->
+    <!-- 6 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-key"></i>  <a href="./Registered.html">Course Registered</a></h1>
+    </div>
+    <!-- 7 -->
+   <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-tag"></i>  <a href="./Rules and Regulation.html">Departmental R&R</a></h1>
+    </div>
+    <!-- 9 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-user-o"></i>  <a href="./Student Fees AD.html">Shool Fees Advising</a></h1>
+    </div>
+    <!-- 10 -->
+       <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-key"></i>  <a href="./Career path.html">Career Path</a></h1>
+    </div>
+     
+</div>
+
+
+
+  </section>
+
+<!-- section two -->
+      <section class="w-[80%] h-full bg-[#FBFBFB] max-sm:w-full scroll">
+        <header class="w-full h-[10%] p-1 flex justify-center items-center">
+<div class="w-[98%] h-full flex justify-center items-center">
+    <div class="w-[40%] h-full flex items-center max-sm:block " >
+
+        
+<div id="mySidenav" class="sidenav max-sm:block flex flex-col justify-center items-center ">
+
+  <div class="w-[99%] h-[18%] bg-[#00B751] rounded-3xl flex justify-center items-center ">
+<img src="./tools/paau.jpg" class="w-[20%]" alt="">
+  <a href="javascript:void(0)" class="closebtn justify-end" onclick="closeNav()">&times;</a>
+</div>
+<div class="w-[99%] h-[82%] bg-[#00B751] mt-1 rounded-3xl flex items-center justify-center flex-col gap-2">
+   <!-- 1 -->
+    <div class="w-[97%] h-[10%] flex items-center text-white">
+        
+<h1 class="flex gap-3.75 ml-1.5 font-bold"> <i class="fa fa-columns"></i>  <a href="./Dashboard.html">Dashboard</a></h1>
+    </div>
+       <div class="w-[97%] h-[10%] flex items-center text-white">
+<h1 class="flex gap-3.75 ml-1.5"><i class="fa fa-book"></i> <a href="./E-Learing.html">E-Learning</a></h1>
+    </div>
+    <!-- 2 -->
+ <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-list"></i>  <a href="./Course List.html">Course List</a></h1>
+    </div>
+    <!-- 3 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-line-chart"></i>  <a href="./Calculate.html">CGPA Information</a></h1>
+    </div>
+    <!-- 4 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="current flex gap-3.75 ml-1.5"> <i class="fa fa-server"></i>  <a href="./Registration.html">Course Registration</a></h1>
+    </div>
+    <!-- 5 -->
+ <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-tag"></i>  <a href="./Rules and Regulation.html">Departmental R&R</a></h1>
+    </div>
+    <!-- 7 -->
+  <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-user-o"></i>  <a href="./Student Fees AD.html">Shool Fees Advising</a></h1>
+    </div>
+    <!-- 8 -->
+       <div class="w-[97%] h-[10%] flex items-center text-white font-bold">
+        
+<h1 class="flex gap-3.75 ml-1.5"> <i class="fa fa-key"></i>  <a href="./Career path.html">Career Path</a></h1>
+    </div>
+</div>
+
+</div>
+<span class="max-sm:block hidden" id="sp" style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776;</span>
+    </div>
+  <div class="w-[30%] h-full flex items-center justify-center">
+<div class="w-[90%] text-white h-[90%] rounded-2xl flex-col flex font-bold p-1">
+<!-- <h1 class="ml-1.5">
+Semester
+<p class="font-extralight">
+   First
+</p>
+</h1> -->
+</div>
+    </div>
+    <div class="w-[30%] h-full flex items-center justify-center">
+<div class="w-[90%] flex justify-center items-center text-white h-[90%] bg-[#00B751] rounded-2xl flex-col font-bold text-[1.7vh] p-1">
+<h1 class="ml-1.5">Session
+<p class="font-extralight">
+    2025/2026
+</p>
+</h1>
+</div>
+    </div>
+</div>
+</header>
+      <nav class="flex justify-center items-center p-2 gap-1 border text-white bg-[#00B751] border-[#0f1c3a] rounded-3xl">
+  <div class=" w-[50%] h-full ">
+    <div class=" mt-1 mb-1 ml-0.5 font-bold">
+      <h1>Welcome to PAAU Portal</h1>
+      <p>Course Registration System</p>
+    </div>
+  </div>
+  <div class="w-[50%] h-full flex gap-5 text-center">
+    <div class="unit-meter"> 
+      <span>Units:</span>
+      <strong id="unitCount">0</strong>
+      <span>/ 24</span>
+      <div id="unitBar"><div id="unitFill"></div></div>
+    </div>
+  </div>
+</nav>
+
+<section class=" mt-2 flex justify-center items-center">
+  <div class="w-[95%] mt-1.5 mb-1.5">
+  <h2 class="font-bold">Register Your <span class="text-red-400">Courses</span><br>for This Semester</h2>
+  <p class="font-bold">Select your level to view available courses. Minimum 18 units & Maximum 24 units.</p>
+  
+  <div class="level-selector flex justify-center gap-3.5 flex-wrap mt-2.5">
+    <button class="level-btn cursor-pointer border border-[#0f1c3a] bg-[#00B751] text-white transition font-bold rounded-[50px] overflow-hidden relative w-25 h-10 text-center p-1.5" onclick="selectLevel(200)" id="btn200"><span class="relative bg-transparent">200 Level</span></button>
+    <button class="level-btn cursor-pointer border border-[#0f1c3a] bg-[#00B751] text-white transition font-bold rounded-[50px] overflow-hidden relative w-25 h-10 text-center p-1.5" onclick="selectLevel(300) " id="btn300"><span class="relative bg-transparent">300 Level</span></button>
+    <button class="level-btn cursor-pointer border border-[#0f1c3a] bg-[#00B751] text-white transition font-bold rounded-[50px] overflow-hidden relative w-25 h-10 text-center p-1.5" onclick="selectLevel(400)" id="btn400"><span class="relative bg-transparent">400 Level</span></button>
+  </div>
+
+  </div>
+</section>
+
+<div class="">
+
+  <!-- Carryover Prompt  -->
+  <div class=" hidden w-full justify-center items-center mb-8 rounded-2xl animate-[fadeIn 0.4s ease] p-1" id="carryoverPrompt">
+    <div class="w-full  text-white rounded-3xl bg-[#00B751]">
+    <h3 class="font-bold ml-2 mt-2 text-2xl">Carryover Check List</h3>
+    <p class="mb-5 text-[15px] ml-2">Do you have any carryover courses from a previous level that you need to register?</p>
+    <div class="co-btns">
+      <button class="co-btn yes ml-2 mb-2.5" onclick="handleCarryover(true)">Yes, I have carryovers</button>
+      <button class="co-btn no ml-2 mb-2.5" onclick="handleCarryover(false)">No carryovers</button>
+    </div>
+    </div>
+  </div>
+
+  <!-- Current Level Courses -->
+  <div class="section-label border border-b-[rgba(14,184,160,0.3)] text-[0.75rem] transform-[uppercase] hidden mb-3.5 p-2.5" id="currentLabel"></div>
+  <div class="course-grid" id="currentGrid"></div>
+
+  <!-- Carryover Section -->
+  <div class="carryover-section" id="carryoverSection">
+    <div class="co-section-label">⚠️ Carryover Courses — Previous Level</div>
+    <div class="course-grid" id="carryoverGrid" style="display:grid;"></div>
+  </div>
+
+  <!-- Register Button -->
+  <div class="register-wrap " id="registerWrap">
+    <button class="" id="registerBtn" onclick="submitRegistration()">Complete Registration →</button>
+  </div>
+
+</div>
+
+<div id="toast"></div>
+
+
+</section>
+</section>
+
+<script>
+// ── ALL COURSES DATA ──
+
+const allCourses = {
+  200: [
+    { code: "FIRST SEMESTER: CSC201", name: "COMPUTER APPLICATION", units: 2 },
+    { code: "FIRST SEMESTER: CSC203", name: "OBJECT-ORIENTED PROGRAMMING", units: 2 },
+    { code: "FIRST SEMESTER: CSC206", name: "COMPUTER PROGRAMMING", units: 3 },
+    { code: "FIRST SEMESTER: CSC207", name: "OPERATING SYSTEM", units: 2 },
+    { code: "FIRST SEMESTER: CSC209", name: "DATABASE DESIGN AND MANAGEMENT I", units: 3 },
+    { code: "FIRST SEMESTER: CSC211", name: "COMPUTER ARCHITECTURE AND ORGANIZATION I", units: 3 },
+    { code: "FIRST SEMESTER: CSC213", name: "COMPILER CONSTRUCTION I", units: 2 },
+    { code: "FIRST SEMESTER: GST207", name: "PEACE STUDIES & CONFLICT RESOLUTION", units: 2 },
+    { code: "FIRST SEMESTER: MAT201", name: "MATHIMATICAL METHODS I", units: 3 },
+    { code: "FIRST SEMESTER: MTH201", name: "Mathematical Methods I", units: 3 },
+    { code: "FIRST SEMESTER: MTH202", name: "PHY203-ELECTRIC CIRCUIT AND ELECYTRONICS I", units: 2 },
+    { code: "FIRST SEMESTER: STA211201", name: "PROBABILITY II", units: 3 },
+
+    { code: "SECOND SEMESTER: CSC202", name: "DISCRETE STRUCTURES", units: 2 },
+    { code: "SECOND SEMESTER: CSC204", name: "FOUNDATION OF DATA STRUCTURE", units: 2 },
+    { code: "SECOND SEMESTER: CSC206", name: "COMPUTER PROGRAMMING II", units: 3 },
+    { code: "SECOND SEMESTER: CSC207", name: "OPERATING SYSTEM", units: 2 },
+    { code: "SECOND SEMESTER: CSC209", name: "DATABASE DESIGN AND MANAGEMENT II", units: 3 },
+    { code: "SECOND SEMESTER: CSC208", name: "COMPUTER HARDWARE", units: 3 },
+    { code: "SECOND SEMESTER: CSC210", name: "FOUNDATION OF SEQUENTIAL PROGRAMMING", units: 2 },
+    { code: "SECOND SEMESTER: CSC212", name: "ALGORITHM AND COMPLEX ANALISIS", units: 2 },
+    { code: "SECOND SEMESTER: EDS202", name: "FOUNDATIO COURSE IN ENTERPRENEURSHIP STUDIES", units: 3 },
+    { code: "SECOND SEMESTER: PHY242-", name: "ELECTRIC CIRCUIT AND ELECTRONICS II", units: 3 },
+    { code: "SECOND SEMESTER: MTH202", name: "PHY203-ELECTRIC CIRCUIT AND ELECYTRONICS I", units: 2 },
+    { code: "SECOND SEMESTER: STS202", name: "STATISTICS FOR PHYSICAL SCIENCE AND ENGINEERING", units: 3 },
+  ],
+
+  300: [
+    { code: "FIRST SEMESTER: CSC301", name: "STRUCTURED PROGRAMMING", units: 3 },
+    { code: "FIRST SEMESTER: CSC303", name: "COMPUTER ARTECTURE AND ORGANISATION II", units: 3 },
+    { code: "FIRST SEMESTER: CSC305", name: "COMPUTATION SCIENCE AND NUMERICAL METHODES", units: 2 },
+    { code: "FIRST SEMESTER: CSC307", name: "OPERATING STYSTEM II", units: 3 },
+    { code: "FIRST SEMESTER: CSC309", name: "SYSTEM ANALYSIS AND DESIGN", units: 3 },
+    { code: "FIRST SEMESTER: CSC311", name: "SURVEY OF PROGRAMMING LANGUAGE", units: 2 },
+    { code: "FIRST SEMESTER: STA335", name: "LINEAR PROGRAMMING", units: 3 },
+    { code: "FIRST SEMESTER: ENG308", name: "Numerical Methods for Engineers", units: 2 },
+    { code: "FIRST SEMESTER: ENG309", name: "Structural Analysis I", units: 3 },
+    { code: "FIRST SEMESTER: ENG310", name: "Machine Design Fundamentals", units: 2 },
+    { code: "FIRST SEMESTER: ENS301", name: "Environmental Engineering", units: 2 },
+    { code: "FIRST SEMESTER: MTH301", name: "Differential Equations", units: 3 },
+
+    { code: "SECOND SEMESTER: CSC399", name: "SIWES", units: 6 },
+  ],
+  400: [
+    { code: "FIRST SEMESTER: CSC401", name: "ORGANIZATION OF COMPUTER PROGRAMMING LANGUAGEs", units: 3 },
+    { code: "FIRST SEMESTER: CSC403", name: "SOFTWARE ENGINEERING", units: 3 },
+    { code: "FIRST SEMESTER: CSC405", name: "DATABASE DESIGN AND MANAGEMENT", units: 2 },
+    { code: "FIRST SEMESTER: CSC407", name: "ARTIFICIAL INTELLIGENCE", units: 3 },
+    { code: "FIRST SEMESTER: CSC499", name: "METHODOLOGY AND SEMINAR", units: 2 },
+    { code: "FIRST SEMESTER: CSC429", name: "PRATICAL AND INFORMATION TECHNOLOGY LAW", units: 3 },
+    { code: "FIRST SEMESTER: CSC413", name: "COMPUTER SYSTEM PERFORMANCE AND EVALUATION", units: 2 },
+    { code: "FIRST SEMESTER: CSC417", name: "WEB PROGRAMMING", units: 3 },
+
+
+    { code: "CSC402", name: "NET-CENTRIC COMPUTING", units: 2 },
+    { code: "CSC404", name: "COMPUTER NETWORK AND COMMUNICATION", units: 3 },
+    { code: "CSC406", name: "HUMAN COMPUTER INTERFACE", units: 2 },
+    { code: "CSC408", name: "COMPILER CONSTRUCTION I", units: 2 },
+    { code: "CSC410", name: "COMPUTER GRAPHICSS & SUALIZATION", units: 2 },
+    { code: "CSC412", name: "MODELING & SIMULATION", units: 2 },
+    { code: "CSC400", name: "FINAL YEAR PROJECT", units: 2 },
+  ]
+};
+
+const MIN_UNITS = 18;
+const MAX_UNITS = 24;
+
+let currentLevel = null;
+let hasCarryover = null;
+let selectedCourses = {}; // { code: courseObj }
+let totalUnits = 0;
+
+function selectLevel(level) {
+  currentLevel = level;
+  hasCarryover = null;
+  selectedCourses = {};
+  totalUnits = 0;
+
+  // Update buttons
+  document.querySelectorAll('.level-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('btn' + level).classList.add('active');
+
+  updateUnitDisplay();
+
+  // Hide everything
+  document.getElementById('carryoverPrompt').style.display = 'none';
+  document.getElementById('carryoverSection').style.display = 'none';
+  document.getElementById('currentGrid').style.display = 'none';
+  document.getElementById('currentLabel').style.display = 'none';
+  document.getElementById('registerWrap').style.display = 'none';
+  document.getElementById('currentGrid').innerHTML = '';
+  document.getElementById('carryoverGrid').innerHTML = '';
+
+  // Show carryover prompt
+  const prompt = document.getElementById('carryoverPrompt');
+  prompt.style.display = 'block';
+  setTimeout(() => prompt.style.animation = 'fadeIn 0.4s ease', 10);
+}
+
+function handleCarryover(yes) {
+  hasCarryover = yes;
+
+  // Show current level courses
+  renderCourses('currentGrid', allCourses[currentLevel], false);
+  document.getElementById('currentLabel').textContent = `${currentLevel} Level Courses`;
+  document.getElementById('currentLabel').style.display = 'block';
+  document.getElementById('currentGrid').style.display = 'grid';
+
+  if (yes) {
+    // Show carryover courses from previous level
+    const prevLevel = currentLevel - 100;
+    if (allCourses[prevLevel]) {
+      renderCourses('carryoverGrid', allCourses[prevLevel], true);
+      document.getElementById('carryoverSection').style.display = 'block';
+    } else {
+      showToast("No previous level courses found.", 'warn');
+      hasCarryover = false;
+    }
+  }
+
+  document.getElementById('registerWrap').style.display = 'block';
+}
+
+function renderCourses(gridId, courses, isCarryover) {
+  const grid = document.getElementById(gridId);
+  grid.innerHTML = '';
+  courses.forEach((course, i) => {
+    const card = document.createElement('div');
+    card.className = 'course-card';
+    card.id = 'card-' + course.code;
+    card.style.animationDelay = (i * 0.04) + 's';
+    card.innerHTML = `
+      <div class="course-code">${isCarryover ? '↩ ' : ''}${course.code}</div>
+      <div class="course-name">${course.name}</div>
+      <div class="course-footer">
+        <div class="course-units">${course.units} unit${course.units > 1 ? 's' : ''}</div>
+        <div class="tick">✓</div>
+      </div>
+    `;
+    card.onclick = () => toggleCourse(course, card);
+    grid.appendChild(card);
+  });
+}
+
+function toggleCourse(course, card) {
+  if (card.classList.contains('disabled')) return;
+
+  if (card.classList.contains('selected')) {
+    // Deselect
+    card.classList.remove('selected');
+    delete selectedCourses[course.code];
+    totalUnits -= course.units;
+  } else {
+    // Select
+    if (totalUnits + course.units > MAX_UNITS) {
+      showToast("🚫 Cannot register any more courses!\nYou've reached the maximum of 24 units.\nTry again next year for remaining courses.", 'error');
+      return;
+    }
+    card.classList.add('selected');
+    selectedCourses[course.code] = course;
+    totalUnits += course.units;
+
+    if (totalUnits === MAX_UNITS) {
+      showToast("✅ You've reached the maximum of 24 units! No more courses can be added.", 'warn');
+      // Disable all unselected cards
+      document.querySelectorAll('.course-card:not(.selected)').forEach(c => c.classList.add('disabled'));
+    }
+  }
+  updateUnitDisplay();
+}
+
+function updateUnitDisplay() {
+  document.getElementById('unitCount').textContent = totalUnits;
+  const pct = Math.min((totalUnits / MAX_UNITS) * 100, 100);
+  document.getElementById('unitFill').style.width = pct + '%';
+  if (totalUnits >= MAX_UNITS) {
+    document.getElementById('unitFill').style.background = 'linear-gradient(90deg, #e84040, #ff6060)';
+  } else if (totalUnits >= MIN_UNITS) {
+    document.getElementById('unitFill').style.background = 'linear-gradient(90deg, var(--teal), var(--gold))';
+  } else {
+    document.getElementById('unitFill').style.background = 'linear-gradient(90deg, var(--teal), var(--gold))';
+  }
+
+  // Re-enable cards if below max
+  if (totalUnits < MAX_UNITS) {
+    document.querySelectorAll('.course-card.disabled').forEach(c => c.classList.remove('disabled'));
+  }
+}
+
+function submitRegistration() {
+  if (Object.keys(selectedCourses).length === 0) {
+    showToast("⚠️ Please select at least one course.", 'warn');
+    return;
+  }
+  if (totalUnits < MIN_UNITS) {
+    showToast(`⚠️ Minimum unit load is ${MIN_UNITS} units. You currently have ${totalUnits} units.`, 'warn');
+    return;
+  }
+
+  // Save to localStorage for page 2
+  const regData = {
+    level: currentLevel,
+    courses: Object.values(selectedCourses),
+    totalUnits,
+    date: new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
+  };
+  localStorage.setItem('registeredCourses', JSON.stringify(regData));
+
+  showToast("🎉 Registration successful! Redirecting…", 'success');
+  setTimeout(() => {
+    window.location.href = 'registered.html';
+  }, 1800);
+}
+
+let toastTimer;
+function showToast(msg, type = 'success') {
+  const t = document.getElementById('toast');
+  clearTimeout(toastTimer);
+  t.textContent = msg;
+  t.className = `show ${type}`;
+  toastTimer = setTimeout(() => { t.classList.remove('show'); }, 4500);
+}
+</script>
+
+
+<script src="./function.js"></script>
+<script src="./course list.js"></script>
+</body>
+</html>
